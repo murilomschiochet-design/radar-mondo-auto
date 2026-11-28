@@ -1,0 +1,12 @@
+{
+ "id": "20261128-20",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "California, terremoto di magnitudo 5.0 vicino a Los Angeles: nessun ferito né danni strutturali",
+ "fontes": ["ANSA", "Guardian"],
+ "links": ["https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/28/terremoto-di-magnitudo-5.0-sulla-costa-vicino-a-los-angeles_83be8612-a712-45fd-8eb6-1c07f0a88678.html", "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake"],
+ "story": {"blocos": ["🌍 Terremoto di magnitudo 5.0 sulla costa della California, vicino a Los Angeles (zona di Manhattan Beach, secondo l'USGS).", "Alle 9:30 locali. Per i vigili del fuoco di Los Angeles, al momento nessun ferito e nessun danno strutturale.", "I pompieri hanno attivato il protocollo sisma: ispezioni da 106 stazioni. Nessun rischio tsunami."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: terremoto di magnitudo 5.0 vicino a Los Angeles.", "Epicentro sulla costa, nella zona di Manhattan Beach, secondo l'USGS.", "Vigili del fuoco: al momento nessun ferito e nessun danno strutturale.", "Attivato il protocollo sisma, controlli da 106 stazioni. Nessun rischio tsunami."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Los_Angeles_skyline_2022.jpg/1920px-Los_Angeles_skyline_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "credito": "Foto: dconvertini (CC BY-SA 2.0)", "pos": "50% 50%"}],
+ "legenda": "Un terremoto di magnitudo 5.0 ha colpito la costa della California, vicino a Los Angeles, alle 9:30 locali (zona di Manhattan Beach, secondo l'USGS). I vigili del fuoco non segnalano per ora feriti né danni strutturali e hanno attivato il protocollo sisma, con controlli da 106 stazioni. Il Centro Usa di allerta tsunami esclude rischi.\n\nFonte: ANSA, Guardian\n\n#notizie #mondo #ultimora #terremoto #California #LosAngeles\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
