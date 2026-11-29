@@ -1,0 +1,36 @@
+{
+ "id": "20261129-16",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Il Washington Post: l'Iran avrebbe usato Starlink negli attacchi contro le forze Usa",
+ "fontes": [
+  "ANSA",
+  "Al Jazeera",
+  "Washington Post"
+ ],
+ "links": [
+  "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/wp-liran-ha-usato-starlink-per-attaccare-obiettivi-usa_0317ed64-b6e7-41ae-9362-67f0d99969ce.html",
+  "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces"
+ ],
+ "story": {
+  "blocos": [
+   "🛰️ Il Washington Post scrive che l'Iran avrebbe usato Starlink negli attacchi contro le forze Usa.",
+   "Secondo il giornale, che cita fonti anonime, Elon Musk si sarebbe infuriato scoprendo due usi non autorizzati del servizio.",
+   "Né SpaceX né l'Iran hanno commentato. Al Jazeera non ha potuto verificare in modo indipendente."
+  ]
+ },
+ "reel_blocos": [
+  "🛰️ ULTIM'ORA: il Washington Post, «l'Iran ha usato Starlink per attaccare obiettivi Usa».",
+  "Secondo fonti anonime, Elon Musk si sarebbe infuriato scoprendo due usi non autorizzati del servizio.",
+  "Né SpaceX né l'Iran hanno commentato. Il Comando Usa non ha risposto.",
+  "Al Jazeera: la notizia non è stata verificata in modo indipendente."
+ ],
+ "fotos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Starlink_6_satellites.jpg/1920px-Starlink_6_satellites.jpg",
+   "credito": "Foto: Jud McCranie (CC BY-SA 4.0)",
+   "pos": "50% 50%"
+  }
+ ],
+ "legenda": "Il Washington Post riferisce che l'Iran avrebbe usato il servizio Starlink di SpaceX negli attacchi contro le forze Usa. Il giornale cita fonti anonime: Elon Musk si sarebbe infuriato scoprendo due usi non autorizzati. SpaceX e Iran non hanno commentato; Al Jazeera precisa di non aver verificato la notizia in modo indipendente.\n\nFonte: ANSA, Al Jazeera, Washington Post\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#notizie #mondo #iran #starlink #ultimora"
+}
