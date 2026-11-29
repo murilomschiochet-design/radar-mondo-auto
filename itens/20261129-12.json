@@ -1,0 +1,12 @@
+{
+ "id": "20261129-12",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Gli Houthi minacciano il porto di Gedda e i porti sauditi sul Mar Rosso; il Pakistan invia truppe in Arabia Saudita",
+ "fontes": ["Al Jazeera", "France24"],
+ "links": ["https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis", "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports"],
+ "story": {"blocos": ["⚠️ Gli Houthi dello Yemen dicono che colpiranno il porto di Gedda e gli altri porti sauditi sul Mar Rosso.", "Rispondono a un attacco saudita contro il porto di Ras Isa, a Hodeidah, secondo la tv Al Masirah.", "Intanto il Pakistan ha inviato truppe in Arabia Saudita: l'esercito non ha detto quante."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: gli Houthi minacciano il porto di Gedda e tutti i porti sauditi sul Mar Rosso.", "Rispondono a un attacco saudita al porto yemenita di Ras Isa, secondo la tv Al Masirah.", "Il Pakistan ha inviato truppe in Arabia Saudita. L'esercito non ha detto quante.", "Gli Houthi hanno invitato i lavoratori a lasciare i porti e le navi ad allontanarsi."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Jeddah_Islamic_Port.jpg/1920px-Jeddah_Islamic_Port.jpg", "credito": "Foto: Meshari Alawfi (CC BY 4.0)", "pos": "50% 50%"}],
+ "legenda": "Gli Houthi dello Yemen hanno dichiarato che colpiranno il porto di Gedda e gli altri porti sauditi sul Mar Rosso, in risposta a un presunto attacco saudita al porto di Ras Isa (Hodeidah). Nel frattempo l'esercito pakistano ha confermato l'invio di truppe in Arabia Saudita, senza indicarne il numero.\n\nFonte: Al Jazeera, France24\nFoto: Meshari Alawfi (CC BY 4.0)\n\n#notizie #mondo #ultimora #yemen #arabiasaudita #marrosso\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
