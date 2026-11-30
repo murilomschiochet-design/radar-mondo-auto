@@ -20,13 +20,14 @@ Você roda de hora em hora, das 06:00 às 23:00 (Roma). A cada rodada: escolhe *
 - Escolha **uma** notícia: a mais relevante e mais nova que não foi dada. Prefira o que interessa a um leitor italiano curioso (grande impacto, fato inédito, algo que todo mundo vai comentar).
 - **Prioridade para o feed (dados de 18/11):** geopolítica e conflito dão de 5 a 80x mais views — ataque/ação militar de grande potência (13.231 views), encontro de líderes mundiais tipo Xi/Putin/Trump (4.249), eleição com virada, guerra/operação militar (1.780). Tecnologia, ciência, espaço, hackers e economia ficaram entre 130 e 365. Então: se houver notícia forte de geopolítica/conflito/líderes mundiais na janela, **ela vai pro reel**; tecnologia, ciência e curiosidade vão **só pro story**, a não ser que seja algo enorme que todo mundo vai comentar.
 - Abra a matéria (WebFetch) e, se for notícia quente, confira em uma segunda fonte.
-- Se não houver nada forte e novo, **não publique** nesta hora: escreva no relatório "nessuna notizia nuova" e pare.
+- **NUNCA fique sem postar (pedido do Murilo em 30/11).** Se não houver nada muito forte, escolha a melhor notícia das últimas horas que ainda não saiu (sempre há algo) e publique normalmente. Só pare se de fato tudo já foi dado.
 
 ## Passo 3 — formato
 - **Story: sempre** (texto em caixas brancas sobre fundo preto).
-- **Post ou Reel: só notícia forte** (fato grande no mundo, ataque hacker relevante, pane ou recorde na aviação/espaço, curiosidade que viraliza) **e** só se respeitar o intervalo:
-  - até `fim_semana1` do `config.json` (22/11): pelo menos `intervalo_feed_min` (90 min) desde o último post/reel em `publicados.json` (campo `quando` dos itens com `formato` post/reel);
-  - depois: pelo menos 60 min.
+- **TODA rodada tem REEL + STORY (desde 30/11): nunca só story.** Story = fundo preto com o texto. Reel = a mesma notícia com imagem atrás.
+  - Ordem de preferência do reel: `reel_video` (vídeo real livre) → `reel_texto` **com foto livre** do assunto → `reel_texto` com foto do protagonista/lugar/instituição → `reel_texto` de fundo preto (último caso).
+  - **Se o vídeo der qualquer problema** (busca sem resultado, site fora, download falhou, folha ruim), NÃO perca tempo: faça na hora o `reel_texto` com foto. Vídeo nunca pode impedir a postagem.
+  - Carrossel continua nas rodadas das 10h e 18h (regra abaixo), no lugar do reel daquela rodada.
 - **REEL é o formato principal do feed** (em conta pequena o reel entrega 10x mais que o carrossel: 155 views contra menos de 10). Mas **o feed não pode virar só reel de fundo preto** (fica feio e repetitivo). Regras de variedade (desde 18/11):
   - `"reel_texto"` **com foto do assunto atrás do texto** é o padrão e **quase obrigatório** (o único reel com foto até 18/11 fez 13.231 views; os de fundo preto ficaram entre 130 e 4.249). Procure a foto com 2–3 buscas diferentes (o lugar, o líder, a instituição, o tipo de míssil/navio/avião) antes de desistir: escreva `reel_blocos` (3 a 5 blocos curtos, o primeiro é o gancho "🔴 ULTIM'ORA: …", "⚠️ …", o último diz o que acontece agora) **e** `fotos` com 1 foto livre do assunto (lugar, objeto, instituição, avião, foguete…). O robô escurece a foto e põe o texto e o chip por cima, com o crédito.
   - `"reel_texto"` **sem foto** (fundo preto) só quando não houver foto livre boa, e **nunca dois seguidos** (veja o `formato` dos últimos itens em `itens/` e `publicados.json`).
@@ -56,7 +57,7 @@ Você roda de hora em hora, das 06:00 às 23:00 (Roma). A cada rodada: escolhe *
     (trechos = [início, duração] dentro do arquivo cortado, somando ~13–14 s; foco 0–1 = altura do corte) e cite o canal também na `legenda`
     ("Video: <Canal> (CC BY)"). Se o YouTube não abrir aqui, o script avisa: siga com foto (o robô também cai sozinho para reel_texto se o arquivo faltar).
     No máximo 5 reel_video por dia (cada vídeo ocupa espaço no repositório).
-- **Foto livre obrigatória** para post/reel: `python foto_livre.py "busca em inglês" 8` (Wikimedia Commons: domínio público, CC0, CC BY, CC BY-SA). Escolha só foto que realmente tenha a ver (o lugar, o objeto, a instituição). Nunca foto de agência (Reuters, AP, Getty, ANSA) nem print de TV/rede social. Se o `foto_livre.py` falhar (ex.: erro 429 do Wikimedia), ele mostra o endereço da busca: abra com WebFetch e escolha pela mesma regra de licença. Sem foto boa → fica só o story.
+- **Foto livre obrigatória** para post/reel: `python foto_livre.py "busca em inglês" 8` (Wikimedia Commons: domínio público, CC0, CC BY, CC BY-SA). Escolha só foto que realmente tenha a ver (o lugar, o objeto, a instituição). Nunca foto de agência (Reuters, AP, Getty, ANSA) nem print de TV/rede social. Se o `foto_livre.py` falhar (ex.: erro 429 do Wikimedia), ele mostra o endereço da busca: abra com WebFetch e escolha pela mesma regra de licença. Sem foto boa → `reel_texto` com foto do protagonista, do lugar ou da instituição; em último caso `reel_texto` de fundo preto. Nunca fica só o story.
 
 ## Passo 4 — escrever `itens/<id>.json`
 ```json
@@ -88,4 +89,4 @@ git add itens/<id>.json && (test -f videos/<id>.mp4 && git add videos/<id>.mp4 |
 (Se o push falhar por mudanças remotas: `git pull --rebase` e push de novo.)
 
 ## Passo 6 — relatório (português, curto)
-Hora, a notícia escolhida (título em italiano + fonte), o formato e por quê; ou "nessuna notizia nuova".
+Hora, a notícia escolhida (título em italiano + fonte), o formato e por quê; (sempre há publicação).
