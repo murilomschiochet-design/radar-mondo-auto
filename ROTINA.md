@@ -66,7 +66,7 @@ Você roda de hora em hora, das 06:00 às 23:00 (Roma). A cada rodada: escolhe *
     "trechos": [[0, 4.6], [6, 4.4], [12, 5.6]], "foco": 0.5, "credito": "Video: <Canal> (CC BY)", "fonte_url": "<link>", "licenca": "CC BY"}`
     (trechos = [início, duração] dentro do arquivo cortado, somando ~13–14 s; foco 0–1 = altura do corte) e cite o canal também na `legenda`
     ("Video: <Canal> (CC BY)"). Se o YouTube não abrir aqui, o script avisa: siga com foto (o robô também cai sozinho para reel_texto se o arquivo faltar).
-    No máximo 5 reel_video por dia (cada vídeo ocupa espaço no repositório).
+    No máximo 3 reel_video por dia (decisão do Murilo em 30/11; conte os itens de hoje com "formato": "reel_video" em itens/). Já teve 3 hoje: reel com foto.
 - **Foto livre obrigatória** para post/reel: `python foto_livre.py "busca em inglês" 8` (Wikimedia Commons: domínio público, CC0, CC BY, CC BY-SA). Escolha só foto que realmente tenha a ver (o lugar, o objeto, a instituição). Nunca foto de agência (Reuters, AP, Getty, ANSA) nem print de TV/rede social. Se o `foto_livre.py` falhar (ex.: erro 429 do Wikimedia), ele mostra o endereço da busca: abra com WebFetch e escolha pela mesma regra de licença. Sem foto boa → `reel_texto` com foto do protagonista, do lugar ou da instituição; em último caso `reel_texto` de fundo preto. Nunca fica só o story.
 
 ## Passo 4 — escrever `itens/<id>.json`
