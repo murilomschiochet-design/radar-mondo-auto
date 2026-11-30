@@ -1,0 +1,12 @@
+{
+ "id": "20261130-20",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Sarkozy, in appello confermati 5 anni per i fondi libici: per ora niente carcere",
+ "fontes": ["ANSA", "France24"],
+ "links": ["https://www.ansa.it/sito/notizie/mondo/2026/11/30/giudici-confermano-in-appello-lassociazione-per-delinquere-a-sarkozy_9207d6a5-951e-4063-9dde-bd451bcfba24.html", "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court"],
+ "story": {"blocos": ["⚖️ Sarkozy: la Corte d'appello di Parigi conferma 5 anni per associazione per delinquere nel caso dei fondi libici.", "Non andrà in carcere subito: ricorso in Cassazione, che sospende la pena. Decisione attesa tra uno e un anno e mezzo.", "Pesa anche l'ineleggibilità di 5 anni: non potrà votare alle presidenziali di aprile-maggio."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: Sarkozy perde in appello", "Confermati 5 anni per associazione per delinquere nel caso dei fondi libici", "Assolto da finanziamento illecito della campagna 2007", "Per ora niente carcere: ricorso in Cassazione", "Ineleggibile per 5 anni: non potrà votare alle presidenziali"],
+ "fotos": [{"url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Nicolas_Sarkozy%2C_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "credito": "Foto: Jean-Louis Aubert (CC BY-SA 2.0)", "pos": "50% 25%"}],
+ "legenda": "La Corte d'appello di Parigi ha confermato la condanna a 5 anni per Nicolas Sarkozy per associazione per delinquere nel caso dei presunti fondi libici per la campagna del 2007. Non è stato disposto l'arresto immediato: la difesa ricorre in Cassazione, che sospende la pena. Sarkozy nega ogni illecito.\n\nFonte: ANSA, France24\n\n#notizie #mondo #ultimora #Sarkozy #Francia\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
