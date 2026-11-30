@@ -1,0 +1,36 @@
+{
+ "id": "20261130-12",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Kuwait, due italiani uccisi da un drone: Teheran nega e parla di operazione sotto falsa bandiera",
+ "fontes": [
+  "ANSA",
+  "Al Jazeera",
+  "CBC"
+ ],
+ "links": [
+  "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/teheran-contesta-la-presenza-dei-2-italiani-nella-base-attaccata-in-kuwait_854900b5-e555-499e-bd8b-fbeaaa4c99b2.html",
+  "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility"
+ ],
+ "story": {
+  "blocos": [
+   "🔴 Kuwait: Teheran nega ogni coinvolgimento nell'attacco con drone in cui sono morti due tecnici italiani.",
+   "Il portavoce Baghaei parla di «operazione sotto falsa bandiera volta a incriminare l'Iran» e chiede perché dei civili italiani fossero in una base militare.",
+   "Secondo Italia e Kuwait, il drone era di fabbricazione iraniana. Teheran non ha portato prove della tesi della falsa bandiera."
+  ]
+ },
+ "reel_blocos": [
+  "🔴 ULTIM'ORA: Kuwait, Teheran nega l'attacco costato la vita a due italiani.",
+  "Il portavoce Baghaei: «Operazione sotto falsa bandiera per incriminarci».",
+  "Secondo Roma e Kuwait City, il drone era di fabbricazione iraniana.",
+  "Teheran non ha presentato prove. Le indagini proseguono."
+ ],
+ "fotos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kuwait_City_Skyline_at_Night_3.jpg/1920px-Kuwait_City_Skyline_at_Night_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: Zairon (CC BY 4.0)",
+   "pos": "50% 50%"
+  }
+ ],
+ "legenda": "L'Iran respinge ogni responsabilità per l'attacco con drone in Kuwait in cui sono morti due tecnici italiani. Il portavoce Baghaei lo definisce un'operazione sotto falsa bandiera, senza portare prove. Secondo Italia e Kuwait, il drone era di fabbricazione iraniana.\n\nFonte: ANSA, Al Jazeera, CBC. Foto: Zairon (CC BY 4.0)\n\n#notizie #mondo #ultimora #kuwait #iran #italia\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
