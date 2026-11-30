@@ -9,6 +9,11 @@
       -> procura nos vídeos recentes do DVIDS (agência de imagens do Pentágono, domínio público).
   python video_livre.py baixar_dvids <numero_do_video_dvids> <iid> [inicio fim]
       -> baixa o vídeo do DVIDS e corta igual ao "baixar".
+  python video_livre.py telegram ["palavra" ...]
+      -> vídeos dos últimos dias nos canais OFICIAIS da Ucrânia no Telegram (Zelensky, Estado-Maior, Ministério da Defesa,
+         inteligência militar HUR, Forças de Drones, Marinha, SBU). Sem palavra = lista todos. Texto em ucraniano: traduza.
+  python video_livre.py baixar_tg <canal/numero> <iid> [inicio fim]
+      -> baixa o vídeo daquele post e corta igual ao "baixar". Crédito obrigatório (vem pronto no resultado).
   python video_livre.py baixar <video_id> <iid> [inicio fim]
       -> confere a licença de novo, baixa até 720p, corta [inicio, fim] (máx. 20 s, sem som) em videos/<iid>.mp4
          e gera videos/<iid>-folha.jpg (1 quadro a cada 2 s) para você OLHAR antes de usar.
@@ -163,6 +168,81 @@ def baixar_dvids(num, iid, ini=None, fim=None):
                                           "credito": "Video: DVIDS / U.S. DoD (pubblico dominio)"})
 
 
+# canais OFICIAIS do governo/forças armadas da Ucrânia no Telegram (vídeo divulgado para a imprensa; uso com crédito)
+TELEGRAM_UA = {
+    "V_Zelenskiy_official": "Presidenza ucraina (Zelensky)",
+    "GeneralStaffZSU": "Stato maggiore delle Forze armate ucraine",
+    "ministry_of_defense_ua": "Ministero della Difesa ucraino",
+    "DIUkraine": "Intelligence militare ucraina (HUR)",
+    "usf_army": "Forze dei sistemi senza pilota ucraine",
+    "ukrainian_navy": "Marina militare ucraina",
+    "SBUkr": "Servizio di sicurezza ucraino (SBU)",
+    "kpszsu": "Aeronautica militare ucraina",
+}
+
+
+def _tg_posts(canal, paginas=3):
+    import re
+    import html as H
+    posts, antes = [], None
+    for _ in range(paginas):
+        url = f"https://t.me/s/{canal}" + (f"?before={antes}" if antes else "")
+        try:
+            h = _get(url)
+        except Exception as e:
+            print(f"SEM ACESSO AO TELEGRAM ({canal}): {str(e)[:100]}")
+            break
+        blocos = h.split('<div class="tgme_widget_message_wrap')[1:]
+        if not blocos:
+            break
+        for b in blocos:
+            dp = re.search(r'data-post="([^"]+)"', b)
+            if not dp:
+                continue
+            num = int(dp.group(1).split("/")[-1])
+            antes = num if antes is None or num < antes else antes
+            vids = re.findall(r'<video[^>]+src="([^"]+)"', b)
+            if not vids:
+                continue
+            quando = (re.search(r'datetime="([^"]+)"', b) or [None, ""])[1]
+            txt = re.search(r'tgme_widget_message_text[^>]*>(.*?)</div>', b, re.S)
+            txt = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", txt.group(1) if txt else ""))).strip()
+            posts.append({"post": dp.group(1), "quando": quando, "texto": txt, "video": H.unescape(vids[0])})
+    return posts
+
+
+def telegram(termos):
+    palavras = [p.lower() for t in termos for p in t.split() if len(p) > 2]
+    for canal, nome in TELEGRAM_UA.items():
+        ps = _tg_posts(canal)
+        if palavras:
+            ps = [p for p in ps if any(w in p["texto"].lower() for w in palavras)]
+        print(f"\n### {nome} (t.me/{canal}) — {len(ps)} vídeo(s)")
+        for p in sorted(ps, key=lambda x: x["quando"], reverse=True)[:8]:
+            print(f"{p['post']} | {p['quando'][:16]} | {p['texto'][:220]}")
+
+
+def baixar_tg(post, iid, ini=None, fim=None):
+    import urllib.request
+    canal, num = post.split("/")[-2], int(post.split("/")[-1])
+    if canal not in TELEGRAM_UA:
+        sys.exit(f"RECUSADO: {canal} não é um canal oficial da lista.")
+    ps = [p for p in _tg_posts(canal, 1) if p["post"] == f"{canal}/{num}"]
+    if not ps:   # post mais antigo: olha mais páginas
+        ps = [p for p in _tg_posts(canal, 6) if p["post"] == f"{canal}/{num}"]
+    if not ps:
+        sys.exit("RECUSADO: não achei vídeo nesse post (pode ser grande demais para a versão web do Telegram).")
+    os.makedirs(os.path.join(BASE, "videos"), exist_ok=True)
+    bruto = os.path.join(BASE, "videos", f"_{iid}.mp4")
+    req = urllib.request.Request(ps[0]["video"], headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=120) as r, open(bruto, "wb") as out:
+        out.write(r.read())
+    _cortar(bruto, iid, ini, fim, None, {"canal": f"{TELEGRAM_UA[canal]} (Telegram ufficiale)",
+                                          "licenca": "vídeo oficial divulgado pelo governo ucraniano (uso de crônica, com crédito)",
+                                          "fonte_url": f"https://t.me/{canal}/{num}", "titulo": ps[0]["texto"][:160],
+                                          "credito": f"Video: {TELEGRAM_UA[canal]}"})
+
+
 def baixar(vid, iid, ini=None, fim=None):
     url = f"https://www.youtube.com/watch?v={vid}"
     os.makedirs(os.path.join(BASE, "videos"), exist_ok=True)
@@ -213,6 +293,10 @@ if __name__ == "__main__":
         dvids(sys.argv[2:])
     elif len(sys.argv) >= 4 and sys.argv[1] == "baixar_dvids":
         baixar_dvids(*sys.argv[2:6])
+    elif len(sys.argv) >= 2 and sys.argv[1] == "telegram":
+        telegram(sys.argv[2:])
+    elif len(sys.argv) >= 4 and sys.argv[1] == "baixar_tg":
+        baixar_tg(*sys.argv[2:6])
     elif len(sys.argv) >= 4 and sys.argv[1] == "baixar":
         baixar(*sys.argv[2:6])
     else:

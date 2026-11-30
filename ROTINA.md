@@ -43,7 +43,17 @@ Você roda de hora em hora, das 06:00 às 23:00 (Roma). A cada rodada: escolhe *
     2. `python video_livre.py oficial "termo em inglês"` — YouTube de órgãos do governo dos EUA (Pentágono, Army, Navy, Air Force,
        Marines, Space Force, CENTCOM, NASA, NOAA, FEMA): domínio público mesmo sem marca CC. Achou: `baixar <video_id> ...` normal.
        Crédito: "Video: <canal> (pubblico dominio)".
-    3. `python video_livre.py buscar ...` (Creative Commons), com as regras abaixo.
+    3. `python video_livre.py telegram "palavra"` — canais OFICIAIS da Ucrânia no Telegram (Zelensky, Estado-Maior, Ministério da Defesa,
+       inteligência HUR, Forças de Drones, Marinha, SBU, Aeronáutica). É de onde as páginas militares grandes tiram os vídeos de ataques
+       de drone a navios, refinarias, pontes, colunas de blindados. Sem palavra lista tudo dos últimos dias; o texto vem em ucraniano: traduza.
+       Achou: `python video_livre.py baixar_tg <canal/numero> <id> <inicio> <fim>` e use o "credito" que o script devolve
+       (ex.: "Video: Stato maggiore delle Forze armate ucraine"). Na legenda escreva também "Video diffuso da …".
+       REGRAS (pedido do Murilo em 30/11, risco aceito só para canais oficiais): só desses canais da lista, NUNCA de canal de
+       blogueiro/jornalista/"insider" nem de vídeo filmado por morador. SÓ imagem de AÇÃO ligada à notícia (ataque a navio, refinaria,
+       veículo, sistema de defesa, interceptação, lançamento): NÃO use entrevista, propaganda de recrutamento, vídeo com legenda grande
+       em ucraniano na tela, nem nada que mostre pessoas sendo atingidas, feridas ou mortas. Diga sempre "secondo Kyiv" / "video diffuso
+       dalle forze ucraine": é material de uma das partes da guerra, não prova independente.
+    4. `python video_livre.py buscar ...` (Creative Commons), com as regras abaixo.
     Vídeo do DVIDS/governo dos EUA serve também para notícia relacionada (ex.: tensão no Golfo → vídeo recente da Marinha dos EUA no Golfo),
     desde que a `legenda` e o crédito deixem claro de onde é o vídeo e que ele mostra aquilo mesmo. Nunca diga que o vídeo é de um fato que ele não mostra.
     NUNCA pegue vídeo de outra página/canal de notícias (Hoje no Mundo Militar, agências, TVs, Telegram de guerra): só a fonte oficial original.
