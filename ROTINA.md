@@ -35,6 +35,17 @@ Você roda de hora em hora, das 06:00 às 23:00 (Roma). A cada rodada: escolhe *
   - **`"reel_video"` — VÍDEO REAL (desde 26/11, pedido do Murilo): o MELHOR formato quando existir.** Para toda notícia forte de feed com imagem
     (explosão, incêndio, desastre, ataque/ação militar, lançamento, acidente, protesto grande), ANTES de escolher foto procure vídeo livre:
     `python video_livre.py buscar "termo em inglês" "outro termo"` (só lista vídeos marcados Creative Commons, já marcando OFICIAL / SUSPEITO).
+    **Desde 30/11 há 3 fontes, tente nesta ordem (pedido do Murilo: mais vídeo real e exclusivo, como as páginas militares grandes):**
+    1. `python video_livre.py dvids "palavra" "outra palavra"` — DVIDS, o banco de vídeos do Pentágono (DOMÍNIO PÚBLICO): ataques
+       e interceptações dos EUA, navios, caças, mísseis, exercícios da OTAN com os EUA. Achou: `python video_livre.py baixar_dvids <numero> <id> <inicio> <fim>`.
+       Crédito: "Video: DVIDS / U.S. DoD (pubblico dominio)".
+    2. `python video_livre.py oficial "termo em inglês"` — YouTube de órgãos do governo dos EUA (Pentágono, Army, Navy, Air Force,
+       Marines, Space Force, CENTCOM, NASA, NOAA, FEMA): domínio público mesmo sem marca CC. Achou: `baixar <video_id> ...` normal.
+       Crédito: "Video: <canal> (pubblico dominio)".
+    3. `python video_livre.py buscar ...` (Creative Commons), com as regras abaixo.
+    Vídeo do DVIDS/governo dos EUA serve também para notícia relacionada (ex.: tensão no Golfo → vídeo recente da Marinha dos EUA no Golfo),
+    desde que a `legenda` e o crédito deixem claro de onde é o vídeo e que ele mostra aquilo mesmo. Nunca diga que o vídeo é de um fato que ele não mostra.
+    NUNCA pegue vídeo de outra página/canal de notícias (Hoje no Mundo Militar, agências, TVs, Telegram de guerra): só a fonte oficial original.
     Serve SÓ: canal OFICIAL (exército, governo, NASA, defesa civil…) ou o PRÓPRIO veículo/pessoa que filmou (ex.: MGR Online filmou o incêndio
     em Bangkok). NUNCA canal que só reenvia vídeo dos outros (Kanal13, "Daily News Explained", compilações, react, vídeo com logo de outra TV),
     mesmo marcado CC. Nunca imagem gráfica (corpos, feridos, momento de morte). Vídeo tem que ser DESTE fato (data de hoje/ontem, mesmo lugar).
@@ -44,7 +55,7 @@ Você roda de hora em hora, das 06:00 às 23:00 (Roma). A cada rodada: escolhe *
     "trechos": [[0, 4.6], [6, 4.4], [12, 5.6]], "foco": 0.5, "credito": "Video: <Canal> (CC BY)", "fonte_url": "<link>", "licenca": "CC BY"}`
     (trechos = [início, duração] dentro do arquivo cortado, somando ~13–14 s; foco 0–1 = altura do corte) e cite o canal também na `legenda`
     ("Video: <Canal> (CC BY)"). Se o YouTube não abrir aqui, o script avisa: siga com foto (o robô também cai sozinho para reel_texto se o arquivo faltar).
-    No máximo 3 reel_video por dia (cada vídeo ocupa espaço no repositório).
+    No máximo 5 reel_video por dia (cada vídeo ocupa espaço no repositório).
 - **Foto livre obrigatória** para post/reel: `python foto_livre.py "busca em inglês" 8` (Wikimedia Commons: domínio público, CC0, CC BY, CC BY-SA). Escolha só foto que realmente tenha a ver (o lugar, o objeto, a instituição). Nunca foto de agência (Reuters, AP, Getty, ANSA) nem print de TV/rede social. Se o `foto_livre.py` falhar (ex.: erro 429 do Wikimedia), ele mostra o endereço da busca: abra com WebFetch e escolha pela mesma regra de licença. Sem foto boa → fica só o story.
 
 ## Passo 4 — escrever `itens/<id>.json`
