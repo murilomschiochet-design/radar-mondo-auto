@@ -831,5 +831,9 @@
   "formato": "reel",
   "story": "18121418120149842",
   "quando": "2026-12-01T13:08+00:00"
+ },
+ "20261201-16": {
+  "pulada": "ficou atrasada (falha numa rodada anterior)",
+  "quando": "2026-12-01T17:03+00:00"
  }
 }
