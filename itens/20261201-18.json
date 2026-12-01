@@ -1,0 +1,15 @@
+{
+ "id": "20261201-18",
+ "formato": "post",
+ "chip": "Mondo",
+ "titulo": "Naufragio al largo della Mauritania: oltre 100 migranti morti, secondo i media",
+ "titulo2": "Il barcone, partito dal Senegal e diretto in Spagna, aveva circa 300 persone a bordo",
+ "fontes": ["ANSA", "Al Jazeera", "BBC"],
+ "links": ["https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania", "https://www.ansa.it/sito/notizie/mondo/2026/12/01/naufragio-in-mauritania-oltre-100-migranti-morti-_63b0d4c8-35ce-4d42-a7ed-98f0f42a2dcc.html", "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o"],
+ "story": {"blocos": ["🌍 Naufragio al largo della Mauritania: oltre 100 migranti morti, secondo i media.", "Il barcone, partito da Bargny (Senegal) e diretto in Spagna, aveva circa 300 persone a bordo, secondo il sindaco di Bargny.", "La BBC cita un funzionario che parla di oltre 220 morti: il bilancio non è ancora definitivo."]},
+ "fotos": [
+  {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/ISS-57_Mauritania_desert_coast.jpg/1920px-ISS-57_Mauritania_desert_coast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "credito": "Foto: NASA (pubblico dominio)", "pos": "50% 50%"},
+  {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Nouadhibou_Ship_Graveyard_%2815166442855%29.jpg/1920px-Nouadhibou_Ship_Graveyard_%2815166442855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "credito": "Foto: Ammar Hassan (CC BY 2.0)", "pos": "50% 50%"}
+ ],
+ "legenda": "Un barcone con circa 300 migranti, partito da Bargny (Senegal) e diretto in Spagna, si è ribaltato al largo della Mauritania, vicino a Nouadhibou. Secondo Al Jazeera, che cita AP e Reuters, i morti sono oltre 100. La BBC riporta invece, citando un funzionario, oltre 220 vittime: il bilancio non è definitivo. È l'ultima di una serie di tragedie sulla rotta verso le Canarie. Le foto sono d'archivio e mostrano la costa della Mauritania.\n\nFonte: ANSA, Al Jazeera, BBC\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#mauritania #migranti #naufragio #ultimora #notizie #mondo"
+}
