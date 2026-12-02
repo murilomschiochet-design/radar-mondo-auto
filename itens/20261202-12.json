@@ -1,0 +1,12 @@
+{
+ "id": "20261202-12",
+ "formato": "reel_texto",
+ "chip": "Spazio",
+ "titulo": "Il Pentagono accusa la Cina: testato un sistema d'arma nello spazio",
+ "fontes": ["Euronews", "France24"],
+ "links": ["https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says", "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon"],
+ "story": {"blocos": ["🛰️ Il Pentagono dice che la Cina ha testato di recente un sistema d'arma nello spazio.", "Secondo Reuters, il test sarebbe avvenuto a fine ottobre: un sistema cinetico in orbita, capace di colpire un altro satellite.", "Pechino: \"sostiene l'uso pacifico dello spazio e si oppone alla sua militarizzazione\"."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: il Pentagono accusa la Cina di aver testato un'arma nello spazio.", "Secondo Reuters, il test sarebbe avvenuto a fine ottobre: un sistema cinetico in orbita.", "Il Pentagono: lo spazio è ormai \"un dominio di guerra\".", "Pechino risponde: \"siamo contrari alla militarizzazione dello spazio\". Trump: \"anche noi testiamo armi nello spazio\"."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Space_Force_Guardians_hone_cyber_defense_skills_using_on-orbit_satellite_%288152901%29.jpg/1920px-Space_Force_Guardians_hone_cyber_defense_skills_using_on-orbit_satellite_%288152901%29.jpg", "credito": "Foto: Ethan Johnson / U.S. Space Force (pubblico dominio)", "pos": "50% 40%"}],
+ "legenda": "Il Pentagono ha dichiarato che la Cina ha testato di recente un sistema d'arma nello spazio, ribadendo che lo spazio è \"un dominio di guerra\". Secondo Reuters il test risale a fine ottobre. Pechino risponde di opporsi alla militarizzazione dello spazio; Trump: \"anche noi testiamo armi nello spazio\".\n\nFonte: Euronews, France24\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#notizie #mondo #spazio #cina #pentagono #ultimora"
+}
