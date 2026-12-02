@@ -1,0 +1,22 @@
+{
+ "id": "20261202-06",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Iran minaccia le esportazioni di petrolio del Golfo: Trump, \"non cerco un accordo\"",
+ "fontes": ["Al Jazeera"],
+ "links": ["https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"],
+ "story": {"blocos": [
+  "⚠️ L'Iran minaccia di bloccare le esportazioni di petrolio del Golfo se gli Usa non revocano il blocco navale dei porti iraniani.",
+  "Il presidente del parlamento Ghalibaf: \"Se noi non esportiamo petrolio nel Golfo Persico, nessun altro potrà farlo\". Trump: \"Non cerco un accordo\".",
+  "Il Qatar, mediatore, dice che i contatti per rilanciare i negoziati continuano."
+ ]},
+ "reel_blocos": [
+  "⚠️ Iran minaccia il petrolio del Golfo",
+  "Il presidente del parlamento Ghalibaf: \"Se noi non esportiamo petrolio nel Golfo Persico, nessun altro potrà farlo\".",
+  "Condizione: la fine del blocco navale Usa dei porti iraniani, in vigore da aprile e ripristinato il 14 luglio.",
+  "Trump: \"Non cerco un accordo\". Oggi l'Irgc ha detto che tre petroliere hanno colpito delle mine.",
+  "Il Qatar, mediatore: contatti in corso, processo \"lungo e difficile\"."
+ ],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/STS004-37-716_-_Strait_of_Hormuz.jpg/1920px-STS004-37-716_-_Strait_of_Hormuz.jpg", "credito": "Foto: NASA (pubblico dominio)", "pos": "50% 50%"}],
+ "legenda": "L'Iran minaccia di bloccare le esportazioni di petrolio dei paesi del Golfo se gli Stati Uniti non revocheranno il blocco navale dei porti iraniani. Trump dice di non cercare un accordo. Il Qatar, mediatore, parla di un processo lungo e difficile.\n\nFonte: Al Jazeera\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#notizie #mondo #ultimora #iran #hormuz #petrolio"
+}
