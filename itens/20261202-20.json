@@ -1,0 +1,13 @@
+{
+ "id": "20261202-20",
+ "formato": "reel_texto",
+ "chip": "Hacker",
+ "titulo": "Foxconn e Accenture confermano violazioni dopo le rivendicazioni di due gang ransomware",
+ "fontes": ["The Record"],
+ "links": ["https://therecord.media/accenture-foxconn-ransomware-cyber"],
+ "story": {"blocos": ["💻 Foxconn e Accenture confermano violazioni informatiche dopo le rivendicazioni di due gang ransomware.", "WhiteArmor dice di aver rubato 12 GB di dati a Foxconn e chiede 15 milioni di dollari. INC rivendica 35 GB di dati di Accenture.", "Foxconn: nessuna cifratura dei sistemi, operazioni normali. Accenture: caso \"limitato a un singolo ambiente\"."]},
+ "fatos": [],
+ "reel_blocos": ["💻 ULTIM'ORA: Foxconn e Accenture confermano violazioni dopo le rivendicazioni di due gang ransomware.", "WhiteArmor dice di aver rubato 12 GB di dati a Foxconn e chiede 15 milioni di dollari di riscatto.", "INC rivendica 35 GB di dati di Accenture. L'azienda: caso \"limitato a un singolo ambiente\".", "Foxconn: nessuna cifratura dei sistemi e operazioni normali. Comparitech: a novembre 1.122 attacchi ransomware, record."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Dingpu_Plant%2C_Hon_Hai_Precision_Ind._20160801.jpg/1920px-Dingpu_Plant%2C_Hon_Hai_Precision_Ind._20160801.jpg", "credito": "Foto: Padai (CC BY-SA 4.0)", "pos": "50% 50%"}],
+ "legenda": "Foxconn e Accenture hanno confermato violazioni informatiche dopo le rivendicazioni di due gang ransomware. WhiteArmor dice di aver rubato 12 GB di dati a Foxconn e chiede 15 milioni di dollari; INC rivendica 35 GB di dati di Accenture. Foxconn afferma di non aver rilevato cifratura dei sistemi, Accenture parla di un caso limitato a un singolo ambiente. Secondo Comparitech, a novembre gli attacchi ransomware sono stati 1.122, un record.\n\nFonte: The Record\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#notizie #hacker #ransomware #cybersecurity #ultimora"
+}
