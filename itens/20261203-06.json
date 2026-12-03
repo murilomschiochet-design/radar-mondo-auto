@@ -1,0 +1,12 @@
+{
+ "id": "20261203-06",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Riad, missile degli Houthi intercettato: i detriti colpiscono una torre, 4 feriti",
+ "fontes": ["Al Jazeera"],
+ "links": ["https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"],
+ "story": {"blocos": ["🔴 Riad: un missile da crociera degli Houthi è stato intercettato, ma i detriti sono caduti su una torre di uffici.", "Quattro feriti, da lievi a moderati: due sauditi e due egiziani, secondo la Protezione civile saudita.", "Gli Houthi non hanno commentato. La coalizione a guida saudita dice di aver abbattuto anche altri missili e droni mercoledì."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: missile degli Houthi su Riad", "Intercettato dalla difesa saudita, ma i detriti colpiscono una torre di uffici", "4 feriti: due sauditi e due egiziani, da lievi a moderati", "Mercoledì la coalizione ha abbattuto altri missili e droni. Gli Houthi non commentano."],
+ "fotos": [{"url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Riyadh_Skyline_New.jpg", "credito": "Foto: Wikimedia Commons (pubblico dominio)", "pos": "50% 50%"}],
+ "legenda": "Un missile da crociera lanciato dagli Houthi dello Yemen contro Riad è stato intercettato dalla difesa saudita, ma i detriti sono caduti su una torre di uffici. Secondo la Protezione civile saudita, quattro feriti (due sauditi e due egiziani), da lievi a moderati. Gli Houthi non hanno commentato.\n\nFonte: Al Jazeera\n\n#notizie #mondo #ultimora #yemen #arabiasaudita #houthi\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
