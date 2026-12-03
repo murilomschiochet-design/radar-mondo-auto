@@ -1,0 +1,12 @@
+{
+ "id": "20261203-12",
+ "formato": "reel_texto",
+ "chip": "Hacker",
+ "titulo": "Big tech USA: «Adottare subito la crittografia avanzata»",
+ "fontes": ["BBC", "Guardian", "ANSA"],
+ "links": ["https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no", "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption", "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/03/big-tech-usa-adottare-prima-possibile-sistemi-crittografia-avanzata_919446f2-7e6d-4933-b100-10390e0bf838.html"],
+ "story": {"blocos": ["⚠️ Allarme cyber: OpenAI, Anthropic, Microsoft e altre big tech USA chiedono alle organizzazioni di adottare «il prima possibile» una crittografia avanzata.", "Si parla di crittografia post-quantistica. Questa settimana la NSA aveva chiesto ai gestori dei sistemi di sicurezza nazionale di accelerare il passaggio.", "Secondo il Guardian, l'appello arriva «amid latest AI discoveries»: «non è più un'esercitazione»."]},
+ "reel_blocos": ["⚠️ ALLARME CYBER: le big tech USA chiedono di cambiare crittografia.", "OpenAI, Anthropic, Microsoft e Google tra i firmatari: servono sistemi di crittografia avanzata «il prima possibile».", "Pochi giorni dopo l'allarme della NSA: i sistemi di sicurezza nazionale devono accelerare sulla crittografia post-quantistica.", "Il Guardian titola: «Non è più un'esercitazione»."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg/1920px-National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg", "credito": "Foto: NSA (pubblico dominio)", "pos": "50% 50%"}],
+ "legenda": "Una coalizione di grandi aziende tech USA, tra cui OpenAI, Anthropic, Microsoft e Google, invita le organizzazioni ad adottare «il prima possibile» sistemi di crittografia avanzata (post-quantistica). L'appello arriva dopo che, questa settimana, la NSA ha chiesto ai gestori dei sistemi di sicurezza nazionale di accelerare il passaggio.\n\nFonte: BBC, Guardian, ANSA\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#cybersecurity #crittografia #NSA #tech #ultimora #notizie"
+}
