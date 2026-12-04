@@ -1,0 +1,21 @@
+{
+ "id": "20261204-06",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Esplosioni nel porto russo di Temryuk, snodo per gas e petrolio",
+ "fontes": ["ANSA", "Kyiv Independent"],
+ "links": ["https://www.ansa.it/sito/notizie/topnews/2026/12/04/esplosioni-nel-porto-russo-di-temryuk_53576d6b-0b93-4328-b593-e4f37312e3b9.html"],
+ "story": {"blocos": [
+  "⚠️ Esplosioni a Temryuk, città portuale russa nella regione di Krasnodar, poco dopo la mezzanotte (ora locale).",
+  "Secondo il canale ucraino Exilenova+, citato dal Kyiv Independent, l'attacco sarebbe di forze ucraine. Nessuna conferma ufficiale.",
+  "Il porto è uno dei principali snodi del sud della Russia per l'export di gas, petrolio e merci."
+ ]},
+ "reel_blocos": [
+  "🔴 ULTIM'ORA: esplosioni nel porto russo di Temryuk, regione di Krasnodar.",
+  "In un video si vedono detonazioni in rapida successione che illuminano il cielo.",
+  "Il porto è uno snodo chiave per l'export di gas, petrolio e merci del sud della Russia.",
+  "Secondo un canale ucraino, l'attacco sarebbe di forze di Kyiv. Nessuna conferma ufficiale."
+ ],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mountain_%22Miska%22%2C_Temryuk.jpg/1920px-Mountain_%22Miska%22%2C_Temryuk.jpg", "credito": "Foto: AlixSaz (CC BY-SA 4.0), Temryuk", "pos": "50% 50%"}],
+ "legenda": "Esplosioni nel porto russo di Temryuk, nella regione di Krasnodar, poco dopo la mezzanotte. In un video si vedono detonazioni in rapida successione. Secondo il canale ucraino Exilenova+, citato dal Kyiv Independent, l'attacco sarebbe di forze ucraine: al momento non c'è conferma ufficiale né vittime riportate. Il porto è uno dei principali snodi del sud della Russia per gas, petrolio e merci.\n\nFonte: ANSA, Kyiv Independent\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#ucraina #russia #ultimora #notizie #mondo"
+}
