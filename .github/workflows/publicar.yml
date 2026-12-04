@@ -18,7 +18,7 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     env:
       PYTHONIOENCODING: utf-8
       USAR_PLAYWRIGHT: "1"
@@ -56,15 +56,22 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
+          falhou=0
           for id in ${{ steps.novos.outputs.ids }}; do
-            for t in 1 2 3; do python publicar.py $id && break; echo "falhou ($t/3): $id"; sleep $((t*45)); done
+            ok=0
+            for t in 1 2 3 4 5; do
+              if python publicar.py $id; then ok=1; break; fi
+              echo "::warning::falhou ($t/5): $id"; [ $t -lt 5 ] && sleep $((t*60))
+            done
+            [ $ok = 1 ] || { echo "::error::NAO PUBLICOU $id depois de 5 tentativas (ver erros.json)"; falhou=1; }
           done
+          exit $falhou
       - name: Salvar registro
         if: always()
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          git add publicados.json 2>/dev/null || true
+          git add publicados.json erros.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "publicados"
           git pull --rebase -q
