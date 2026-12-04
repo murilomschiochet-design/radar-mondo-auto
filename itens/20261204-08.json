@@ -1,0 +1,12 @@
+{
+ "id": "20261204-08",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "La Russia colpisce le sottostazioni elettriche di Kiev e Dnipro",
+ "fontes": ["France24"],
+ "links": ["https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes"],
+ "story": {"blocos": ["⚠️ Attacchi russi nella notte contro le sottostazioni elettriche nelle regioni di Dnipro e Kiev, secondo il ministero della Difesa di Mosca.", "DTEK: Dnipro e parte dell'area circostante senza corrente «a causa di un incidente». Non parla di attacco.", "Ieri un raid russo su Kiev ha ucciso almeno 10 persone, secondo il sindaco Klitschko."]},
+ "reel_blocos": ["⚠️ ULTIM'ORA: la Russia colpisce le sottostazioni elettriche di Kiev e Dnipro.", "Lo dice il ministero della Difesa russo: attacchi notturni all'energia ucraina.", "DTEK: Dnipro senza corrente «a causa di un incidente».", "Ieri a Kiev un raid ha ucciso almeno 10 persone, secondo Klitschko. L'inverno è alle porte."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%93%D0%95%D0%A1.jpg/1920px-%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%93%D0%95%D0%A1.jpg", "credito": "Foto: Ukrhydroenergo (CC BY-SA 4.0), centrale idroelettrica di Kiev, immagine d'archivio", "pos": "50% 50%"}],
+ "legenda": "Il ministero della Difesa russo dice di aver colpito sottostazioni elettriche nelle regioni di Dnipro e Kiev. DTEK parla di Dnipro senza corrente «a causa di un incidente», senza citare un attacco. Ieri un raid su Kiev ha ucciso almeno 10 persone, secondo il sindaco Klitschko.\n\nFonte: France24\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#notizie #mondo #ultimora #ucraina #russia #kiev"
+}
