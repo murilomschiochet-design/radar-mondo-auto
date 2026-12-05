@@ -1,0 +1,12 @@
+{
+ "id": "20261205-12",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Kiev, raid notturni russi: almeno 2 morti e 17 feriti, secondo la polizia ucraina. Mosca parla di obiettivi militari",
+ "fontes": ["ANSA", "Ukrinform"],
+ "links": ["https://www.ansa.it/sito/notizie/mondo/europa/2026/12/05/kiev-almeno-2-morti-e-17-feriti-nei-raid-notturni-russi-sulla-capitale_7b7158db-aad9-4f4c-b18e-34137b9b5b04.html", "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/05/mosca-massicci-attacchi-su-industrie-militari-e-siti-energetici-in-ucraina_b50758c0-84b9-4888-a834-bbc5365e4e43.html"],
+ "story": {"blocos": ["🔴 Kiev sotto attacco dalla sera: almeno 2 morti e 17 feriti, secondo la polizia ucraina.", "Colpiti i distretti Holosiivskyi, Darnytskyi, Dniprovskyi e Shevchenkivskyi. Danni a edifici, auto e infrastrutture.", "Mosca dice di aver colpito industria militare ed energia in Ucraina. Nessuna conferma indipendente."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: Kiev sotto attacco dalla sera, esplosioni per tutta la notte.", "Almeno 2 morti e 17 feriti, secondo la polizia ucraina. Danni a case, uffici e auto.", "Mosca: «massicci attacchi» con droni e missili su industria militare ed energia in Ucraina.", "Le versioni non sono verificate in modo indipendente."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kyiv_skyline_%2815688086793%29.jpg/1920px-Kyiv_skyline_%2815688086793%29.jpg", "credito": "Foto: Sergey Galyonkin (CC BY-SA 2.0)", "pos": "50% 50%"}],
+ "legenda": "Kiev è sotto attacco dalla sera di ieri: almeno 2 morti e 17 feriti, secondo la polizia ucraina citata da Ukrinform. Colpiti quattro distretti, con danni a edifici residenziali e amministrativi. Il ministero della Difesa russo parla di attacchi su industria militare ed energia in diverse regioni ucraine: versioni non verificate in modo indipendente.\n\nFonte: ANSA, Ukrinform\nFoto: Sergey Galyonkin (CC BY-SA 2.0)\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#notizie #mondo #ultimora #ucraina #kiev #russia"
+}
