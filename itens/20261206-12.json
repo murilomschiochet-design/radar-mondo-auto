@@ -1,0 +1,21 @@
+{
+ "id": "20261206-12",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Iran: «Sequestrata la nave-drone Usa che ha salvato il pilota dell'F-16»",
+ "fontes": ["Al Jazeera", "Guardian"],
+ "links": ["https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot"],
+ "story": {"blocos": [
+  "⚠️ L'Iran dice di aver sequestrato la nave-drone americana che ha soccorso il pilota dell'F-16 abbattuto vicino a Hormuz.",
+  "I militari iraniani hanno diffuso un video: per Al Jazeera si tratta di un Saronic Corsair, costruito negli Usa. Non c'è una verifica indipendente.",
+  "Gli Usa dicono che il pilota è in condizioni stabili. Nessuna conferma americana sul sequestro."
+ ]},
+ "reel_blocos": [
+  "⚠️ L'Iran dice di aver sequestrato la nave-drone Usa che ha salvato il pilota dell'F-16.",
+  "I militari iraniani hanno diffuso un video: per Al Jazeera è un Saronic Corsair, di fabbricazione americana.",
+  "Il video non è verificato in modo indipendente. Da Washington nessuna conferma sul sequestro.",
+  "Gli Usa: il pilota è in condizioni stabili."
+ ],
+ "fotos": [{"url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/A_USN_prototype_unmanned_surface_vessel_-_part_of_Project_Overlord_-b.jpg", "credito": "Foto d'archivio: US Navy (pubblico dominio)", "pos": "50% 50%"}],
+ "legenda": "L'Iran afferma di aver sequestrato la nave-drone americana che ha soccorso il pilota di un F-16 abbattuto nell'area dello Stretto di Hormuz. I militari iraniani hanno diffuso un video; per Al Jazeera si tratta di un Saronic Corsair di fabbricazione Usa. Non c'è verifica indipendente e gli Usa non hanno confermato il sequestro: dicono solo che il pilota è in condizioni stabili.\n\nFonte: Al Jazeera, Guardian\n\n#notizie #mondo #ultimora #iran #hormuz\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
