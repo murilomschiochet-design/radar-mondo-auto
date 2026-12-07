@@ -997,5 +997,110 @@
   "formato": "reel",
   "story": "17897697003440022",
   "quando": "2026-12-04T21:05+00:00"
+ },
+ "20261205-06": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-05T05:04+00:00"
+ },
+ "20261205-08": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-05T07:04+00:00"
+ },
+ "20261205-10": {
+  "formato": "post",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-05T09:04+00:00"
+ },
+ "20261205-12": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-05T11:04+00:00"
+ },
+ "20261205-14": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-05T13:04+00:00"
+ },
+ "20261205-16": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-05T15:04+00:00"
+ },
+ "20261205-18": {
+  "formato": "post",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-05T17:04+00:00"
+ },
+ "20261205-20": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-05T19:04+00:00"
+ },
+ "20261205-22": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-05T21:04+00:00"
+ },
+ "20261206-06": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-06T05:04+00:00"
+ },
+ "20261206-08": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-06T07:04+00:00"
+ },
+ "20261206-10": {
+  "formato": "post",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-06T09:04+00:00"
+ },
+ "20261206-12": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-06T11:04+00:00"
+ },
+ "20261206-14": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-06T13:04+00:00"
+ },
+ "20261206-16": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-06T15:04+00:00"
+ },
+ "20261206-18": {
+  "formato": "post",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-06T17:04+00:00"
+ },
+ "20261206-20": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-06T19:04+00:00"
+ },
+ "20261206-22": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-06T21:04+00:00"
+ },
+ "20261207-06": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-07T05:04+00:00"
+ },
+ "20261207-08": {
+  "formato": "reel_texto",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-07T07:04+00:00"
+ },
+ "20261207-10": {
+  "formato": "post",
+  "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
+  "quando": "2026-12-07T09:04+00:00"
  }
 }
