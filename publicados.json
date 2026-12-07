@@ -1102,5 +1102,11 @@
   "formato": "post",
   "registro": "publicada (feed+story) na 1ª tentativa; IDs não salvos por bug no passo 'Salvar registro' 05–07/12",
   "quando": "2026-12-07T09:04+00:00"
+ },
+ "20261207-12": {
+  "feed": "18076916975595370",
+  "formato": "reel",
+  "story": "17973303909239757",
+  "quando": "2026-12-07T11:04+00:00"
  }
 }
