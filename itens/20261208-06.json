@@ -1,0 +1,12 @@
+{
+ "id": "20261208-06",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Gli Houthi colpiscono una centrale elettrica saudita sull'isola di Farasan",
+ "fontes": ["Guardian", "Xinhua"],
+ "links": ["https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia", "https://english.news.cn/20261207/0cb7c0d0a2184db886621405d71b47e9/c.html"],
+ "story": {"blocos": ["⚠️ Gli Houthi dello Yemen hanno colpito anche una centrale elettrica sull'isola saudita di Farasan, nel Mar Rosso.", "La coalizione guidata dall'Arabia Saudita ha confermato l'attacco: nessun ferito. Non ha precisato la natura dell'attacco né i danni.", "Gli Houthi parlano di ritorsione per i raid sauditi in Yemen, che secondo loro hanno ucciso nove persone. Nessuna verifica indipendente."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: dopo la torre di Riad, gli Houthi colpiscono una centrale elettrica saudita.", "Obiettivo: l'isola di Farasan, nel Mar Rosso. Lo conferma la coalizione a guida saudita.", "Nessun ferito. Gli Houthi parlano di ritorsione per i raid sauditi in Yemen.", "Cosa succede adesso: la tensione tra Riad e gli Houthi continua a salire."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Farasan_and_Dahlak_Islands_ISS042.jpg/1920px-Farasan_and_Dahlak_Islands_ISS042.jpg", "credito": "Foto: ISS 42 mission crew / NASA (pubblico dominio)", "pos": "50% 40%"}],
+ "legenda": "Gli Houthi dello Yemen hanno colpito una centrale elettrica sull'isola saudita di Farasan, nel Mar Rosso, lo stesso giorno della torre di Riad. La coalizione a guida saudita conferma l'attacco e riferisce che non ci sono feriti. Gli Houthi parlano di ritorsione per i raid sauditi in Yemen: nessuna verifica indipendente.\n\nFonte: Guardian, Xinhua\n\n#notizie #mondo #ultimora #yemen #arabiasaudita #houthi\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
