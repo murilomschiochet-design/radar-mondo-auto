@@ -1,0 +1,12 @@
+{
+ "id": "20261208-20",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Usa, incriminati tre uomini per aver dirottato chip Nvidia verso la Cina: legati a Megaspeed",
+ "fontes": ["BBC", "ANSA"],
+ "links": ["https://www.bbc.co.uk/news/articles/cm3wg2131z7yo", "https://www.ansa.it/sito/notizie/mondo/2026/12/08/tre-persone-incriminate-negli-usa-per-aver-dirottato-tecnologia-nvidia_ecc55890-e8ca-4ffa-bdfd-a4058c07da55.html"],
+ "story": {"blocos": ["💻 Il Dipartimento di Giustizia USA incrimina tre uomini per aver dirottato server con chip Nvidia verso la Cina, violando i divieti di export.", "Uno di loro, il cinese Shuwei Shao, avrebbe operato per conto di Megaspeed, la società di Singapore al centro del caso Nvidia.", "Shao e Chang sono latitanti; Liaw, cittadino americano, attende il processo. Nvidia: «Collaboriamo con le autorità»."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: gli Usa incriminano tre uomini per chip Nvidia finiti in Cina.", "Secondo il Dipartimento di Giustizia, avrebbero aggirato i divieti di export di tecnologia per l'IA.", "Shuwei Shao, cinese, avrebbe operato per conto di Megaspeed. Shao e Chang sono latitanti.", "Liaw, cittadino americano, attende il processo. Nvidia: «Collaboriamo con le autorità»."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/1920px-NVIDIA_Headquarters.jpg", "credito": "Foto: Coolcaesar (CC BY-SA 4.0)", "pos": "50% 50%"}],
+ "legenda": "Il Dipartimento di Giustizia USA ha incriminato tre uomini – Yih-Shyan Liaw, Ruei-Tsang Chang e Shuwei Shao – per aver dirottato verso la Cina server con chip Nvidia, in violazione delle norme americane sull'export. Secondo l'accusa, Shao avrebbe agito per conto di Megaspeed, società di Singapore al centro del caso Nvidia. Shao e Chang sono latitanti, Liaw attende il processo. Nvidia dichiara di collaborare con le autorità.\n\nFonte: BBC, ANSA\nFoto: Coolcaesar (CC BY-SA 4.0)\n\n#notizie #mondo #ultimora #nvidia #cina #usa\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
