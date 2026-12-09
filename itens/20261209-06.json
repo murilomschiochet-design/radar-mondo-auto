@@ -1,0 +1,12 @@
+{
+ "id": "20261209-06",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Gli Houthi colpiscono la Kingdom Tower di Riad: 13 feriti",
+ "fontes": ["Euronews", "DW", "Guardian"],
+ "links": ["https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13", "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459", "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"],
+ "story": {"blocos": ["🔴 Un proiettile ha colpito la Kingdom Tower, grattacielo di 99 piani a Riad: danni materiali e 13 feriti.", "La Protezione civile saudita attribuisce il lancio alla milizia Houthi. Sette feriti sono sauditi, sei stranieri.", "È il terzo grattacielo colpito nella capitale in meno di una settimana, dopo la Al Faisaliah Tower."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: colpita la Kingdom Tower di Riad", "Un proiettile ha centrato il grattacielo di 99 piani: danni e 13 feriti.", "Per la Protezione civile saudita è stato lanciato dagli Houthi. La coalizione dice di aver abbattuto due missili da crociera.", "È il terzo grattacielo colpito a Riad in meno di una settimana."],
+ "fotos": [{"url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Kingdom_Centre%2C_Riyadh_%286129688934%29.jpg", "credito": "Foto: Wajahat Mahmood (CC BY-SA 2.0)", "pos": "50% 40%"}],
+ "legenda": "La Kingdom Tower, grattacielo di 99 piani a Riad, è stata colpita da un proiettile: danni materiali e 13 feriti, sette sauditi e sei stranieri. La Protezione civile saudita parla di un lancio della milizia Houthi; la coalizione afferma di aver abbattuto due missili da crociera. Due giorni prima era stata presa di mira la Al Faisaliah Tower.\n\nFonte: Euronews, DW, Guardian\n\n#notizie #mondo #ultimora #riad #houthi #arabiasaudita\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
