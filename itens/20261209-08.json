@@ -1,0 +1,12 @@
+{
+ "id": "20261209-08",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Mosca: massiccio attacco notturno su Kiev e Zaporizhzhia",
+ "fontes": ["ANSA", "TASS"],
+ "links": ["https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/mosca-lanciato-massiccio-attacco-nelle-regioni-di-kiev-e-zaporizhzhia_799d9fc9-263a-4d55-8ab7-20b665888cf4.html"],
+ "story": {"blocos": ["🔴 Secondo il Ministero della Difesa russo, nella notte è stato lanciato un massiccio attacco sulle regioni di Kiev e Zaporizhzhia.", "Mosca parla di armi di precisione a lungo raggio e droni d'attacco contro stabilimenti militari e metallurgici e un'infrastruttura di trasporto.", "Per ora la versione è solo quella russa: nessuna verifica indipendente nel testo ANSA."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: Mosca annuncia un massiccio attacco su Kiev e Zaporizhzhia.", "Secondo il Ministero della Difesa russo: armi di alta precisione e droni d'attacco.", "Obiettivi dichiarati: stabilimenti militari e metallurgici e un'infrastruttura di trasporto.", "Versione russa, per ora senza verifica indipendente."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kyiv_skyline_%2815688086793%29.jpg/1920px-Kyiv_skyline_%2815688086793%29.jpg", "credito": "Foto: Sergey Galyonkin (CC BY-SA 2.0)", "pos": "50% 50%"}],
+ "legenda": "Il Ministero della Difesa russo, citato da TASS e ripreso dall'ANSA, dice di aver lanciato nella notte un massiccio attacco con armi di alta precisione e droni contro stabilimenti militari e metallurgici nelle regioni di Kiev e Zaporizhzhia.\n\nÈ la versione di una delle parti in conflitto: non c'è ancora una verifica indipendente.\n\nFonte: ANSA, TASS\n\n#notizie #mondo #ultimora #ucraina #russia #kiev\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
