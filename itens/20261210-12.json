@@ -1,0 +1,25 @@
+{
+ "id": "20261210-12",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Putin: la conquista del Donetsk è l'obiettivo principale in Ucraina",
+ "fontes": ["ANSA"],
+ "links": [
+  "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/putin-la-conquista-del-donetsk-e-lobiettivo-principale-in-ucraina_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html",
+  "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/putin-il-nostro-arsenale-nucleare-di-gran-lunga-superiore-alla-nato_b7c6610c-8961-4925-a841-220157199989.html",
+  "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/putin-le-minacce-a-kaliningrad-solo-per-distrarci-dal-mar-nero_28e48b4b-3125-44fa-a027-936c96e891bd.html"
+ ],
+ "story": {"blocos": [
+  "🔴 Putin, nella conferenza stampa di fine anno: la conquista del Donetsk è «l'obiettivo principale» della Russia in Ucraina.",
+  "Dice anche che l'arsenale nucleare russo è «di gran lunga superiore» a quello della Nato.",
+  "Su Kaliningrad: secondo Putin le minacce servono a distrarre dal Mar Nero, ma Mosca schiererà sistemi militari nell'exclave."
+ ]},
+ "reel_blocos": [
+  "🔴 ULTIM'ORA: Putin alla conferenza di fine anno.",
+  "«L'obiettivo principale» in Ucraina: conquistare il Donetsk.",
+  "Sul nucleare: l'arsenale russo è «di gran lunga superiore» a quello della Nato, dice Putin.",
+  "Kaliningrad: Mosca schiererà sistemi militari nell'exclave."
+ ],
+ "fotos": [{"url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Vladimir_Putin_%282025-09-02%29.jpg", "credito": "Foto: Kremlin.ru (CC BY 4.0)", "pos": "50% 30%"}],
+ "legenda": "Alla conferenza stampa di fine anno Vladimir Putin ha detto che la conquista del Donetsk è l'obiettivo principale della Russia in Ucraina. Ha aggiunto che l'arsenale nucleare russo sarebbe «di gran lunga superiore» a quello della Nato e che Mosca schiererà sistemi militari a Kaliningrad. Sono dichiarazioni del presidente russo.\n\nFonte: ANSA\nFoto: Kremlin.ru (CC BY 4.0)\n\n#notizie #mondo #ultimora #putin #russia #ucraina\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
