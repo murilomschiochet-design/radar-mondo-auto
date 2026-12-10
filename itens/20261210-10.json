@@ -1,0 +1,12 @@
+{
+ "id": "20261210-10",
+ "formato": "reel_texto",
+ "chip": "Clima",
+ "titulo": "Copernicus: novembre 2026 è il primo mese oltre i 2 °C sopra i livelli preindustriali",
+ "fontes": ["ANSA", "Copernicus"],
+ "links": ["https://www.ansa.it/sito/notizie/mondo/2026/12/10/copernicus-novembre-il-primo-mese-che-ha-superato-i-2-gradi-di-aumento-della-temperatura_19ee69e0-49b9-4604-b7bf-ab1c5179ff07.html"],
+ "story": {"blocos": ["🌍 Copernicus: novembre 2026 è il primo mese che supera i 2 °C di aumento rispetto ai livelli preindustriali.", "Temperatura media globale: 2,05 °C sopra la media di novembre del 1850-1900. È il novembre più caldo mai registrato.", "È il quarto mese consecutivo sopra la soglia di 1,5 °C dell'accordo di Parigi. Anche l'autunno boreale è stato il più caldo di sempre."]},
+ "reel_blocos": ["🌍 CLIMA: novembre 2026 è il primo mese oltre i 2 °C.", "+2,05 °C sopra la media di novembre 1850-1900, dice Copernicus.", "È il novembre più caldo mai registrato e il quarto mese di fila sopra 1,5 °C.", "Anche l'autunno boreale 2026 è il più caldo di sempre."],
+ "fotos": [{"url": "https://upload.wikimedia.org/wikipedia/commons/5/56/NOAA_photo_collage_heat_wave_drought_hurricane_wildfire_glacial_ice_loss.png", "credito": "Foto: NOAA (pubblico dominio)", "pos": "50% 50%"}],
+ "legenda": "Novembre 2026 è il primo mese in cui la temperatura media globale supera di oltre 2 °C i livelli preindustriali: +2,05 °C rispetto alla media di novembre 1850-1900, secondo il servizio climatico europeo Copernicus. È il novembre più caldo mai registrato, il quarto mese consecutivo sopra la soglia di 1,5 °C fissata dall'accordo di Parigi, e l'autunno boreale più caldo di sempre.\n\nFonte: ANSA, Copernicus (C3S)\nFoto: NOAA (pubblico dominio)\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#clima #copernicus #notizie #mondo #ambiente #riscaldamentoglobale"
+}
