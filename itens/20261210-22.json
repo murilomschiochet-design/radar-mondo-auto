@@ -1,0 +1,12 @@
+{
+ "id": "20261210-22",
+ "formato": "reel_texto",
+ "chip": "Tecnologia",
+ "titulo": "France 24: un terminale Starlink visto tra i Pasdaran iraniani",
+ "fontes": ["France24"],
+ "links": ["https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals"],
+ "story": {"blocos": ["🛰️ Secondo un'inchiesta di FRANCE 24, un terminale Starlink è comparso tra i Guardiani della Rivoluzione iraniani.", "La foto è stata pubblicata il 4 dicembre su un canale Telegram vicino ai Pasdaran e rimossa dopo circa quattro ore.", "Tre esperti l'hanno identificato come uno Starlink Mini. Non è provato che sia stato usato in attacchi né che fosse connesso alla rete."]},
+ "reel_blocos": ["🛰️ SECONDO FRANCE 24: un terminale Starlink tra i Pasdaran iraniani.", "La foto, pubblicata il 4 dicembre su un canale Telegram vicino ai Pasdaran, mostra un dispositivo sul parabrezza di un mezzo militare.", "Tre esperti: è uno Starlink Mini. Non è provato che sia stato usato contro le forze Usa.", "SpaceX aveva definito «gravemente inaccurato» il report del Washington Post. Teheran: «bottino legittimo»."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/SpaceX_Starlink_User_Terminal_v2_%2851740775162%29.jpg/1920px-SpaceX_Starlink_User_Terminal_v2_%2851740775162%29.jpg", "credito": "Foto: jurvetson (CC BY 2.0)", "pos": "50% 50%"}],
+ "legenda": "Un'inchiesta di FRANCE 24 ha individuato un terminale Starlink tra i Guardiani della Rivoluzione iraniani: la foto, pubblicata il 4 dicembre su un canale Telegram vicino ai Pasdaran, è stata rimossa dopo circa quattro ore. Tre esperti lo identificano come uno Starlink Mini. L'inchiesta non prova che sia stato usato in attacchi contro le forze Usa né che fosse connesso alla rete. SpaceX aveva negato il report del Washington Post del 28 novembre; il portavoce degli Esteri iraniano parla di \"bottino legittimo\" senza confermare l'uso.\n\nFonte: France24\nFoto: jurvetson (CC BY 2.0)\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#notizie #mondo #ultimora #iran #starlink #spacex"
+}
