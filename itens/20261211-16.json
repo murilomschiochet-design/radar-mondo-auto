@@ -1,0 +1,23 @@
+{
+ "id": "20261211-16",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Zaporizhzhia: raid russo su un minibus, almeno 20 morti",
+ "fontes": ["ANSA", "AFP"],
+ "links": ["https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html"],
+ "story": {"blocos": [
+  "🔴 Zaporizhzhia, Ucraina: salito ad almeno 20 il bilancio dei morti del raid russo su un minibus.",
+  "Lo riferiscono le autorità locali, secondo l'agenzia AFP rilanciata dall'ANSA.",
+  "Il numero dei feriti non è stato indicato."
+ ]},
+ "reel_blocos": [
+  "🔴 ULTIM'ORA: raid russo su un minibus a Zaporizhzhia.",
+  "Il bilancio è salito ad almeno 20 morti.",
+  "Lo riferiscono le autorità locali, secondo l'AFP.",
+  "Il numero dei feriti non è ancora stato indicato."
+ ],
+ "fotos": [
+  {"url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Destructions_in_Zaporizhzhia_after_Russian_attack%2C_2023-12-29_%2801%29.jpg", "credito": "Foto: National Police of Ukraine (CC BY 4.0), archivio", "pos": "50% 50%"}
+ ],
+ "legenda": "È salito ad almeno 20 il bilancio dei morti del raid russo su un minibus a Zaporizhzhia, in Ucraina. Lo riferiscono le autorità locali, secondo l'agenzia AFP rilanciata dall'ANSA. Il numero dei feriti non è stato indicato.\n\nFonte: ANSA, AFP\nFoto: National Police of Ukraine (CC BY 4.0), archivio (Zaporizhzhia)\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#ucraina #zaporizhzhia #ultimora #notizie #mondo"
+}
