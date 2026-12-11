@@ -1,0 +1,24 @@
+{
+ "id": "20261211-22",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Zelensky: 'L'Ucraina sostiene il cessate il fuoco'. Trump parla di tregue e scambio di 3.404 prigionieri",
+ "fontes": ["ANSA", "CBS News"],
+ "links": [
+  "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/zelensky-sosteniamo-il-cessate-il-fuoco.-e-buona-occasione-per-fermare-la-guerra_1542d3be-c41e-4cbd-9ddc-afd6323c8260.html",
+  "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+ ],
+ "story": {"blocos": [
+  "🔴 Zelensky dopo la telefonata con Trump: «Il presidente americano ha proposto un cessate il fuoco e l'Ucraina lo sostiene».",
+  "Secondo Trump, le tregue andrebbero dal 31 dicembre al 2 gennaio e dal 6 all'8 gennaio. Kiev dice che i dettagli vanno ancora definiti.",
+  "Previsto anche uno scambio di 3.404 prigionieri, metà per parte: Kiev ha confermato il suo sì."
+ ]},
+ "reel_blocos": [
+  "🔴 ULTIM'ORA: Zelensky risponde sulla tregua.",
+  "«Il presidente americano ha proposto un cessate il fuoco e l'Ucraina lo sostiene».",
+  "Secondo Trump: 31 dicembre-2 gennaio e 6-8 gennaio. Kiev: i dettagli vanno ancora definiti.",
+  "Scambio di 3.404 prigionieri, metà per parte: Kiev ha confermato."
+ ],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Volodymyr_Zelensky_Official_portrait.jpg/1920px-Volodymyr_Zelensky_Official_portrait.jpg", "credito": "Foto: president.gov.ua (CC BY 4.0)", "pos": "50% 30%"}],
+ "legenda": "Dopo la telefonata con Donald Trump, Volodymyr Zelensky ha scritto su X: «Il presidente americano ha proposto un cessate il fuoco e l'Ucraina lo sostiene». Secondo Trump le tregue sarebbero dal 31 dicembre al 2 gennaio e dal 6 all'8 gennaio; Kiev precisa che i dettagli vanno ancora definiti. Previsto anche uno scambio di 3.404 prigionieri, diviso a metà tra le parti: Kiev ha confermato il suo accordo.\n\nFonte: ANSA, CBS News\nFoto: president.gov.ua (CC BY 4.0)\n\n#notizie #mondo #ultimora #Ucraina #Russia #Zelensky\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
