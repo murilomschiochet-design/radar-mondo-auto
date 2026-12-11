@@ -1,0 +1,12 @@
+{
+ "id": "20261211-08",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Kiev: attacco russo nella notte, due morti e sei feriti",
+ "fontes": ["ANSA"],
+ "links": ["https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/attacco-russo-su-periferia-di-kiev-due-morti-e-sei-feriti_b0601ac4-db12-4ec7-961c-04bc37b8f916.html", "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/raid-russo-su-kiev-colpito-il-ponte-yuzhny_a7511728-df80-4d21-bc09-a0b8a681648d.html"],
+ "story": {"blocos": ["🔴 Attacco russo nella notte su Kiev: due morti e sei feriti nel quartiere di Buchansky, secondo le autorità ucraine.", "Distrutti e incendiati due edifici residenziali privati. Lo dice Timur Tkachenko, capo dell'amministrazione militare della capitale.", "Mosca dichiara di aver colpito il ponte Yuzhny sul Dnipro, una sottostazione elettrica e lo stabilimento Makarov a Dnipro."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: attacco russo nella notte su Kiev.", "Due morti e sei feriti nel quartiere di Buchansky, secondo le autorità ucraine.", "Mosca dice di aver colpito il ponte Yuzhny sul Dnipro e una sottostazione elettrica.", "Il traffico sul ponte era già sospeso da giorni per precedenti attacchi."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2019-07-13_Dnieper_River_in_Kyiv_and_Podil_Bridge_2.jpg/1920px-2019-07-13_Dnieper_River_in_Kyiv_and_Podil_Bridge_2.jpg", "credito": "Foto: Maksym Kozlenko (CC BY-SA 4.0)", "pos": "50% 50%"}],
+ "legenda": "Attacco russo nella notte su Kiev: due morti e sei feriti nel quartiere di Buchansky, secondo le autorità ucraine; distrutti due edifici residenziali privati. Il ministero della Difesa russo dichiara di aver colpito il ponte Yuzhny sul Dnipro, una sottostazione elettrica e lo stabilimento Makarov a Dnipro. Informazioni di parte, senza verifica indipendente.\n\nFonte: ANSA\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#notizie #mondo #ultimora #Kiev #Ucraina #Russia"
+}
