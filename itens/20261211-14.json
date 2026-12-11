@@ -1,0 +1,32 @@
+{
+ "id": "20261211-14",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Kiev: autobomba nel centro della città, almeno 4 morti. La procura: atto terroristico",
+ "fontes": ["ANSA", "Interfax-Ukraine"],
+ "links": [
+  "https://www.ansa.it/sito/notizie/mondo/2026/12/11/auto-esplode-nel-centro-di-kiev-almeno-4-morti_ad6d2f9a-657f-4508-9b8d-a53fb8f35729.html",
+  "https://en.interfax.com.ua/news/general/1250896.html"
+ ],
+ "story": {
+  "blocos": [
+   "🔴 Un'auto è esplosa nel centro di Kiev, in via Velyka Zhytomyrska: almeno 4 morti secondo la polizia.",
+   "La procura ucraina l'ha classificata come atto terroristico e ha aperto un'indagine. Nessuno ha rivendicato.",
+   "Secondo media ucraini, tra le vittime ci sarebbe un alto ufficiale: nessuna conferma ufficiale. Il sindaco Klitschko: non è legata all'attacco russo."
+  ]
+ },
+ "reel_blocos": [
+  "🔴 ULTIM'ORA: auto esplode nel centro di Kiev, almeno 4 morti.",
+  "È successo in via Velyka Zhytomyrska, quartiere Shevchenkivskyi: due auto in fiamme.",
+  "La procura ucraina parla di atto terroristico. Nessuna rivendicazione.",
+  "Media ucraini: tra le vittime un alto ufficiale. Nessuna conferma ufficiale."
+ ],
+ "fotos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Kyiv_Pechersk_Lavra_-_View_from_the_Dnieper_River.jpg/1920px-Kyiv_Pechersk_Lavra_-_View_from_the_Dnieper_River.jpg",
+   "credito": "Foto: Ввласенко (CC BY 4.0), archivio",
+   "pos": "50% 50%"
+  }
+ ],
+ "legenda": "Un'auto è esplosa nel centro di Kiev, in via Velyka Zhytomyrska: almeno 4 morti secondo la polizia, due auto in fiamme. La procura ucraina ha classificato l'episodio come atto terroristico e ha aperto un'indagine; nessuno ha rivendicato. Il sindaco Klitschko precisa che non è legato all'attacco russo sulla città. Media ucraini parlano di un alto ufficiale tra le vittime, ma manca la conferma ufficiale.\n\nFonte: ANSA, Interfax-Ukraine\nFoto: Ввласенко (CC BY 4.0), archivio (veduta di Kiev)\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#kiev #ucraina #ultimora #notizie #mondo"
+}
