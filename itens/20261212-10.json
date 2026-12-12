@@ -1,0 +1,12 @@
+{
+ "id": "20261212-10",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Usa: il Senato approva 82 a 14 la legge per evitare lo shutdown del governo",
+ "fontes": ["Al Jazeera"],
+ "links": ["https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"],
+ "story": {"blocos": ["🇺🇸 Usa: il Senato approva con 82 voti a 14 il provvedimento per evitare lo shutdown.", "I fondi alle agenzie federali sono garantiti fino al 19 marzo.", "La legge, già passata alla Camera, ora va alla firma di Trump."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: il Senato Usa approva la legge per evitare lo shutdown.", "Il voto finale è di 82 a 14.", "Agenzie federali finanziate fino al 19 marzo.", "Il testo, già approvato dalla Camera, ora passa a Trump per la firma."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/1920px-Capitol_Building_Full_View.jpg", "credito": "Foto: Noclip (pubblico dominio) - Campidoglio, immagine d'archivio", "pos": "50% 50%"}],
+ "legenda": "Il Senato degli Stati Uniti ha approvato con 82 voti a 14 il provvedimento per evitare lo shutdown del governo. I fondi alle agenzie federali sono garantiti fino al 19 marzo. Il testo, già approvato dalla Camera, passa ora alla firma del presidente Trump.\n\nFonte: Al Jazeera\nFoto: Noclip (pubblico dominio), immagine d'archivio del Campidoglio\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#usa #senato #shutdown #ultimora #notizie #mondo"
+}
