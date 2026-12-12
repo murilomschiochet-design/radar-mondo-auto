@@ -44,5 +44,19 @@
    "quando": "2026-12-10T21:05+00:00",
    "erro": "RuntimeError: Instagram 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://radar-mondo-midia.murilomschiochet.workers.dev/20261210-22/capa.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developer"
   }
+ ],
+ "20261212-06": [
+  {
+   "quando": "2026-12-12T05:03+00:00",
+   "erro": "RuntimeError: Instagram 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://radar-mondo-midia.murilomschiochet.workers.dev/20261212-06/capa.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developer"
+  },
+  {
+   "quando": "2026-12-12T05:04+00:00",
+   "erro": "RuntimeError: Instagram 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://radar-mondo-midia.murilomschiochet.workers.dev/20261212-06/capa.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developer"
+  },
+  {
+   "quando": "2026-12-12T05:06+00:00",
+   "erro": "RuntimeError: Instagram 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Não foi possível obter a mídia deste URI: https://radar-mondo-midia.murilomschiochet.workers.dev/20261212-06/capa.jpg.Verifique a seção de limitações no nosso documento de desenvolvimento para mais informações: https://developer"
+  }
  ]
 }
