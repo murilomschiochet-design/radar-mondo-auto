@@ -1,0 +1,12 @@
+{
+ "id": "20261212-16",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Belgio: il re accetta le dimissioni del governo De Wever dopo il fallimento dei negoziati sul bilancio",
+ "fontes": ["ANSA", "Euronews"],
+ "links": ["https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/il-re-del-belgio-accetta-le-dimissioni-di-de-wever_661b0f51-664a-488b-b426-e83cb1f4a315.html", "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation"],
+ "story": {"blocos": ["🔴 Belgio: il re accetta le dimissioni del governo di Bart De Wever.", "Il governo cade dopo il fallimento dei negoziati sul bilancio tra i partiti della coalizione.", "Il Palazzo reale: l'esecutivo resta in carica per gli affari correnti. Al momento non sono indicati tempi per un nuovo governo."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: Belgio, cade il governo De Wever.", "Il re accetta le dimissioni dopo il fallimento dei negoziati sul bilancio.", "Il governo resta in carica per gli affari correnti.", "Non sono ancora indicati tempi per un nuovo governo né eventuali elezioni."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Visit_of_Bart_De_Wever%2C_Belgian_Prime_Minister%2C_to_the_European_Commission.jpg/1920px-Visit_of_Bart_De_Wever%2C_Belgian_Prime_Minister%2C_to_the_European_Commission.jpg", "credito": "Foto: Dati Bendo / Commissione europea (CC BY 4.0)", "pos": "50% 35%"}],
+ "legenda": "Il re del Belgio ha accettato le dimissioni del governo guidato da Bart De Wever, dopo il fallimento dei negoziati sul bilancio tra i partiti della coalizione. Il Palazzo reale ha incaricato l'esecutivo di occuparsi degli affari correnti; non sono stati indicati tempi per un nuovo governo.\n\nFonte: ANSA, Euronews\nFoto: Dati Bendo / Commissione europea (CC BY 4.0)\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#belgio #bruxelles #ultimora #notizie #mondo"
+}
