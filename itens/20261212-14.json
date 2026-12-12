@@ -1,0 +1,12 @@
+{
+ "id": "20261212-14",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Serbia, esplosione nella fabbrica di esplosivi: 7 morti e circa 1.300 feriti, secondo la polizia",
+ "fontes": ["ANSA", "DW", "Guardian"],
+ "links": ["https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/esplosione-in-serbia-7-morti-e-1300-feriti-in-nuovo-bilancio-provvisorio_1a9d858f-8a1c-44af-be62-1aa46af44b44.html", "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-7-injures-1-300/a-80206839"],
+ "story": {"blocos": ["🔴 Serbia: sale il bilancio dell'esplosione nella fabbrica di esplosivi di Barič, vicino a Belgrado.", "Secondo la polizia: 7 morti e circa 1.300 feriti (bilancio provvisorio). Per il ministero della Salute oltre mille feriti, tra cui 90 bambini.", "Il ministro della Difesa Gasic: «Non escludiamo il sabotaggio». Barič è stata sgomberata."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: Serbia, sale il bilancio dell'esplosione a Barič.", "Secondo la polizia: 7 morti e circa 1.300 feriti, bilancio provvisorio.", "Il ministero della Salute parla di oltre mille feriti, tra cui 90 bambini.", "Il ministro della Difesa Gasic: «Non escludiamo il sabotaggio». Barič è stata sgomberata."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Belgrade_at_night_%2855664798383%29.jpg/1920px-Belgrade_at_night_%2855664798383%29.jpg", "credito": "Foto: Jorge Franganillo (CC BY 4.0) - Belgrado, immagine d'archivio", "pos": "50% 50%"}],
+ "legenda": "Nuovo bilancio provvisorio per l'esplosione nella fabbrica di esplosivi di Barič, a circa 50 km da Belgrado: secondo la polizia 7 morti e circa 1.300 feriti. Il ministero della Salute parla di oltre mille feriti, tra cui 90 bambini. Il ministro della Difesa Gasic non esclude il sabotaggio; la cittadina è stata sgomberata.\n\nFonte: ANSA, DW, Guardian\nFoto: Jorge Franganillo (CC BY 4.0), immagine d'archivio di Belgrado\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#serbia #belgrado #ultimora #notizie #mondo"
+}
