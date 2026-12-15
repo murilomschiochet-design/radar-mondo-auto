@@ -1,0 +1,33 @@
+{
+ "id": "20261215-18",
+ "formato": "reel_texto",
+ "chip": "Aviazione",
+ "titulo": "JFK, New York: collidono le code di un Boeing 787 El Al e di un jet Delta Connection. Tre feriti lievi",
+ "fontes": ["Al Jazeera", "CBS News", "CBC"],
+ "links": [
+  "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three",
+  "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+  "https://www.cbc.ca/news/world/us-nyc-jfk-airport-collision-9.7461946"
+ ],
+ "story": {
+  "blocos": [
+   "✈️ All'aeroporto JFK di New York si sono scontrate le code di due aerei: un Boeing 787 di El Al e un jet regionale di Endeavor Air (Delta Connection).",
+   "Secondo la FAA, l'aereo El Al, diretto a Tel Aviv, era in fase di pushback. Tre persone ferite in modo lieve.",
+   "Circa 310 passeggeri a bordo dei due aerei sono stati fatti scendere. La FAA aprirà un'indagine."
+  ]
+ },
+ "reel_blocos": [
+  "✈️ JFK, NEW YORK: si scontrano le code di due aerei a terra.",
+  "Coinvolti un Boeing 787 di El Al, diretto a Tel Aviv, e un jet regionale Endeavor Air (Delta Connection), diretto a Buffalo.",
+  "Tre persone ferite in modo lieve. Circa 310 passeggeri fatti scendere dai due aerei.",
+  "La FAA indaga sull'incidente. El Al: passeggeri riprotetti su altri voli."
+ ],
+ "fotos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/El_Al_Israel_Airlines_%28Retro_livery%29_Boeing_787-9_Dreamliner_4X-EDF_arriving_at_JFK_Airport.jpg/1920px-El_Al_Israel_Airlines_%28Retro_livery%29_Boeing_787-9_Dreamliner_4X-EDF_arriving_at_JFK_Airport.jpg",
+   "credito": "Foto d'archivio: Adam Moreira (CC BY-SA 4.0)",
+   "pos": "50% 50%"
+  }
+ ],
+ "legenda": "Incidente a terra all'aeroporto JFK di New York: le code di un Boeing 787 di El Al e di un jet regionale Endeavor Air (Delta Connection) si sono scontrate durante il pushback. Tre persone ferite in modo lieve, circa 310 passeggeri fatti scendere. La FAA indaga.\n\nFonte: Al Jazeera, CBS News, CBC\nFoto d'archivio: Adam Moreira (CC BY-SA 4.0)\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#notizie #mondo #aviazione #jfk #newyork #ultimora"
+}
