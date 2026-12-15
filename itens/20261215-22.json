@@ -1,0 +1,12 @@
+{
+ "id": "20261215-22",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Kiev, missili balistici russi sulla capitale: almeno 4 morti e 3 feriti, dice il sindaco",
+ "fontes": ["ANSA", "Reuters", "Kyiv Independent"],
+ "links": ["https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/sindaco-di-kiev-4-morti-per-il-raid-russo-con-missili-balistici-sulla_65532969-cab7-49ab-9521-dfdd5b511bab.html", "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"],
+ "story": {"blocos": ["🔴 Missili balistici russi sulla capitale ucraina nella serata del 15 dicembre.", "Il sindaco di Kiev, Vitali Klitschko, parla di almeno 4 morti e 3 feriti: il bilancio è provvisorio.", "L'attacco arriva mentre è in corso lo scambio di prigionieri tra Ucraina e Russia."]},
+ "reel_blocos": ["🔴 ULTIM'ORA: missili balistici russi su Kiev.", "Il sindaco Klitschko: almeno 4 morti e 3 feriti. Bilancio provvisorio.", "L'attacco arriva durante lo scambio di prigionieri tra Ucraina e Russia.", "Si attendono aggiornamenti su danni e vittime."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kyiv_skyline_%2815688086793%29.jpg/1920px-Kyiv_skyline_%2815688086793%29.jpg", "credito": "Foto d'archivio: Sergey Galyonkin (CC BY-SA 2.0)", "pos": "50% 50%"}],
+ "legenda": "Missili balistici russi hanno colpito Kiev nella serata del 15 dicembre. Secondo il sindaco Vitali Klitschko ci sono almeno 4 morti e 3 feriti, ma il bilancio è provvisorio. L'attacco è avvenuto mentre era in corso lo scambio di prigionieri tra Ucraina e Russia.\n\nFonte: ANSA, Reuters, Kyiv Independent\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#notizie #mondo #ultimora #Ucraina #Kiev #Russia"
+}
