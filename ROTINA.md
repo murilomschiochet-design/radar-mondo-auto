@@ -2,6 +2,25 @@
 
 Você roda de hora em hora, das 06:00 às 23:00 (Roma). A cada rodada: escolhe **a notícia mais quente da última hora** que ainda não foi dada, escreve em **italiano** e grava `itens/<id>.json`. O push dispara o GitHub Actions, que gera as artes e publica na hora.
 
+## ⚠️ TESTE DE ALCANCE — 16/12 a 26/12 (pedido do Murilo em 16/12). ESTAS REGRAS VALEM ACIMA DE TODO O RESTO DESTE ARQUIVO
+Desde 02/12 os reels caíram de ~5–12 mil views para ~400 (só os seguidores veem). Suspeitas: o Instagram passou a ver a página como
+**política** (a Meta não recomenda política a quem não segue) e como **agregador repetitivo** (9 reels iguais por dia, notícia repetida).
+1. **Só 4 reels por dia, nas rodadas das 08h, 12h, 16h e 20h (Roma).** Nas rodadas das 06h, 10h, 14h, 18h e 22h o item é
+   `"formato": "story"` (só story, sem reel). Isto substitui a regra "TODA rodada tem REEL + STORY" do Passo 3.
+2. **Pelo menos 2 dos 4 reels do dia SEM política:** espaço, aviação, hackers/segurança digital, ciência, tecnologia, desastres naturais,
+   clima, grandes acidentes, curiosidades (chip `Spazio`, `Aviazione`, `Hacker`, `Scienza`, `Tecnologia`, `Clima`, `Curiosità`).
+   Antes de escrever, conte os reels de hoje em `itens/`. Se faltam rodadas de reel para cumprir os 2, ESTE reel tem que ser não político.
+   Isto substitui a "Prioridade para o feed" do Passo 2 (que mandava geopolítica para o reel e ciência/tecnologia para o story).
+3. **Nunca no reel** (só story): eleição, voto, partido, governo/premier/ministro declarando algo, parlamento, lei, tribunal/processo,
+   protesto político, imigração, diplomacia de cúpula (vertice, encontro de líderes). Guerra/ação militar pode ir ao reel só como FATO
+   visível (ataque, interceptação, navio, míssil, lançamento), no máximo 1 por dia, de preferência `reel_video`.
+4. **Sem repetição:** nada de assunto que já saiu no FEED (reel) nas últimas 48 h, mesmo com "fato novo" (aí vai só no story).
+   Nos stories continua a regra das 24 h.
+5. **Mais original:** nos reels, tente sempre `reel_video` primeiro (DVIDS, NASA, ESA, governo dos EUA, CC do autor) e escolha fotos
+   variadas. O gancho do reel deve ser um fato curioso/impressionante, não "🔴 ULTIM'ORA" toda vez (varie: ✈️, 🚀, 💻, 🌋, 🤯, número forte).
+6. No relatório (Passo 6), diga se a rodada foi reel ou story e se o reel foi político ou não.
+Depois de 26/12: Claude compara no painel views dos reels por tema antes de mudar qualquer coisa.
+
 ## Linha editorial (o mais importante)
 - Mundo, geopolítica **neutra**, hackers e segurança digital, aviação, espaço e ciência, tecnologia, grandes fatos e curiosidades do que está acontecendo agora. **Não** é página de política partidária: nada de opinião, nada de "lado", nada de adjetivo contra ou a favor de governo ou partido.
 - **Nunca invente nada.** Cada fato precisa estar na matéria que você abriu. Número, nome e citação exatamente como na fonte.
@@ -18,13 +37,13 @@ Você roda de hora em hora, das 06:00 às 23:00 (Roma). A cada rodada: escolhe *
 ## Passo 2 — coletar e escolher
 - `python coletar.py 2` (manchetes das últimas 2 h em `manchetes.json`). Se o comando falhar, use WebFetch nos RSS listados em `coletar.py`.
 - Escolha **uma** notícia: a mais relevante e mais nova que não foi dada. Prefira o que interessa a um leitor italiano curioso (grande impacto, fato inédito, algo que todo mundo vai comentar).
-- **Prioridade para o feed (dados de 18/11):** geopolítica e conflito dão de 5 a 80x mais views — ataque/ação militar de grande potência (13.231 views), encontro de líderes mundiais tipo Xi/Putin/Trump (4.249), eleição com virada, guerra/operação militar (1.780). Tecnologia, ciência, espaço, hackers e economia ficaram entre 130 e 365. Então: se houver notícia forte de geopolítica/conflito/líderes mundiais na janela, **ela vai pro reel**; tecnologia, ciência e curiosidade vão **só pro story**, a não ser que seja algo enorme que todo mundo vai comentar.
+- **(SUSPENSA no teste 16–26/12, veja o topo.)** **Prioridade para o feed (dados de 18/11):** geopolítica e conflito dão de 5 a 80x mais views — ataque/ação militar de grande potência (13.231 views), encontro de líderes mundiais tipo Xi/Putin/Trump (4.249), eleição com virada, guerra/operação militar (1.780). Tecnologia, ciência, espaço, hackers e economia ficaram entre 130 e 365. Então: se houver notícia forte de geopolítica/conflito/líderes mundiais na janela, **ela vai pro reel**; tecnologia, ciência e curiosidade vão **só pro story**, a não ser que seja algo enorme que todo mundo vai comentar.
 - Abra a matéria (WebFetch) e, se for notícia quente, confira em uma segunda fonte.
 - **NUNCA fique sem postar (pedido do Murilo em 30/11).** Se não houver nada muito forte, escolha a melhor notícia das últimas horas que ainda não saiu (sempre há algo) e publique normalmente. Só pare se de fato tudo já foi dado.
 
 ## Passo 3 — formato
 - **Story: sempre** (texto em caixas brancas sobre fundo preto).
-- **TODA rodada tem REEL + STORY (desde 30/11): nunca só story.** Story = fundo preto com o texto. Reel = a mesma notícia com imagem atrás.
+- **(SUSPENSA no teste 16–26/12: reel só às 08h, 12h, 16h e 20h, veja o topo.)** **TODA rodada tem REEL + STORY (desde 30/11): nunca só story.** Story = fundo preto com o texto. Reel = a mesma notícia com imagem atrás.
   - Ordem de preferência do reel: `reel_video` (vídeo real livre) → `reel_texto` **com foto livre** do assunto → `reel_texto` com foto do protagonista/lugar/instituição → `reel_texto` de fundo preto (último caso).
   - **Se o vídeo der qualquer problema** (busca sem resultado, site fora, download falhou, folha ruim), NÃO perca tempo: faça na hora o `reel_texto` com foto. Vídeo nunca pode impedir a postagem.
   - **SEM CARROSSEL desde 09/12** (pedido do Murilo): todas as rodadas são reel.
