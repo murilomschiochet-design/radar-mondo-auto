@@ -1,0 +1,13 @@
+{
+ "id": "20261216-20",
+ "formato": "reel_texto",
+ "chip": "Tecnologia",
+ "titulo": "California, chip Nvidia per 200 milioni di dollari trovati in due camion rubati",
+ "fontes": ["The Guardian", "UPI", "ABC7"],
+ "links": ["https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california", "https://www.upi.com/Top_News/US/2026/12/16/California-stolen-Nvidia-chips-recovered/6681797427179/"],
+ "story": {"blocos": ["💻 California: recuperati chip Nvidia per oltre 200 milioni di dollari da due camion rubati.", "La polizia di Fontana: un camion è stato fermato dagli agenti di Ontario, il secondo trovato a Palmdale. Due uomini arrestati.", "Non è stato reso noto di che chip si tratti, da dove siano stati rubati e dove fossero diretti. Le indagini continuano."]},
+ "fatos": [],
+ "reel_blocos": ["💻 200 MILIONI DI DOLLARI in chip Nvidia, trovati in due camion rubati.", "California: un camion segnalato come rubato è stato fermato su un'autostrada dagli agenti di Ontario.", "Il secondo rimorchio è stato trovato a Palmdale. Due uomini arrestati, secondo la polizia.", "Non si sa ancora di che chip si tratti né dove fossero diretti. Le indagini sono in corso."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/NVidia_GK107-860-A2.jpg/1920px-NVidia_GK107-860-A2.jpg", "credito": "Foto: Phiarc (CC BY-SA 4.0)", "pos": "50% 50%"}],
+ "legenda": "Chip Nvidia per oltre 200 milioni di dollari sono stati recuperati in California da due camion rubati. Secondo la polizia, un camion è stato fermato su un'autostrada dagli agenti di Ontario e un secondo rimorchio è stato trovato a Palmdale; due uomini sono stati arrestati. Non è noto di che chip si tratti né dove fossero diretti.\n\nFonte: The Guardian, UPI, ABC7\nFoto: Phiarc (CC BY-SA 4.0)\n\n#notizie #mondo #tecnologia #nvidia #california\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
