@@ -1,0 +1,13 @@
+{
+ "id": "20261216-16",
+ "formato": "reel_texto",
+ "chip": "Hacker",
+ "titulo": "Australia, attacco hacker a Woolworths: scaffali vuoti e spesa online ferma fino al 2027",
+ "fontes": ["Euronews", "Guardian"],
+ "links": ["https://www.euronews.com/2026/12/16/empty-shelves-at-australias-woolworths-after-cyberattack", "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"],
+ "story": {"blocos": ["💻 Australia: dopo un attacco informatico, Woolworths ha sospeso la spesa online da circa una settimana.", "Il gigante dei supermercati è tornato ai sistemi manuali e fatica a gestire le consegne di prodotti freschi: in alcuni negozi gli scaffali sono vuoti.", "Secondo il Guardian, la spesa online non tornerà prima del 2027 e un tribunale ha concesso un'ingiunzione sui «dati potenzialmente coinvolti»."]},
+ "fatos": [],
+ "reel_blocos": ["💻 Un attacco hacker svuota gli scaffali di Woolworths, il gigante dei supermercati australiani.", "La spesa online è ferma da circa una settimana. L'azienda è tornata ai sistemi manuali.", "A Brisbane, a pochi giorni da Natale, ci sono scaffali vuoti e avvisi di ritardi nelle forniture.", "Secondo il Guardian, la spesa online non tornerà prima del 2027."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Woolworths_Booragoon%2C_2026_%2801%29.jpg/1920px-Woolworths_Booragoon%2C_2026_%2801%29.jpg", "credito": "Foto: Bahnfrend (CC BY-SA 4.0)", "pos": "50% 50%"}],
+ "legenda": "Un attacco informatico ha colpito Woolworths, il più grande gigante dei supermercati australiani: la spesa online è sospesa da circa una settimana e l'azienda, tornata ai sistemi manuali, fatica a gestire le consegne di prodotti freschi. In alcuni negozi, come a Brisbane, gli scaffali sono vuoti. Secondo il Guardian, la spesa online non tornerà prima del 2027.\n\nFonte: Euronews, Guardian\nFoto: Bahnfrend (CC BY-SA 4.0)\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#notizie #mondo #hacker #cybersecurity #australia #woolworths"
+}
