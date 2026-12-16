@@ -1,0 +1,12 @@
+{
+ "id": "20261216-06",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Cuba, grazia presidenziale per 709 detenuti: accordo con il Vaticano",
+ "fontes": ["France24", "DW"],
+ "links": ["https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican", "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558"],
+ "story": {"blocos": ["🌍 Cuba concede la grazia presidenziale a 709 detenuti, in base a un accordo con il Vaticano.", "Il governo parla di una decisione presa «in occasione delle festività natalizie». Non è stata indicata una data per le scarcerazioni.", "È il terzo round di rilasci dell'anno: circa 50 a marzo e oltre 2.000 ad aprile."]},
+ "reel_blocos": ["🔴 CUBA: grazia presidenziale per 709 detenuti.", "È parte di un accordo con il Vaticano, annunciato dal governo.", "Decisione presa «in occasione delle festività natalizie». Nessuna data per i rilasci.", "È il terzo round dell'anno: ~50 a marzo, oltre 2.000 ad aprile."],
+ "fotos": [{"url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Habana_-_El_capitolio_de_noche.jpg", "credito": "Foto: Carlos Jordi (pubblico dominio)", "pos": "50% 50%"}],
+ "legenda": "Cuba ha annunciato la grazia presidenziale per 709 detenuti, nell'ambito di un accordo con il Vaticano. Il governo parla di una decisione presa per le festività natalizie. Non è stata comunicata una data per i rilasci né se tra i graziati ci siano prigionieri di coscienza. È il terzo round di rilasci quest'anno.\n\nFonte: France24, DW\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#notizie #mondo #ultimora #Cuba #Vaticano"
+}
