@@ -1,0 +1,12 @@
+{
+ "id": "20261217-20",
+ "formato": "reel_texto",
+ "chip": "Scienza",
+ "titulo": "Fusione nucleare, la cinese Energy Singularity: plasma stabile per 5,5 ore",
+ "fontes": ["Live Science", "Xinhua"],
+ "links": ["https://www.livescience.com/planet-earth/nuclear-energy/nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours"],
+ "story": {"blocos": ["🔬 Fusione nucleare: la società cinese Energy Singularity dice di aver mantenuto un plasma stabile per 19.835 secondi, circa 5,5 ore, nel suo tokamak HH70.", "Il precedente record era di 18.974 secondi, del reattore giapponese TRIAM-1M nel 2003.", "Il dato è annunciato dall'azienda e non c'è ancora una verifica indipendente. È un traguardo di durata, non un passo verso l'energia pronta all'uso."]},
+ "reel_blocos": ["🔬 FUSIONE NUCLEARE: plasma stabile per 5,5 ore", "La società cinese Energy Singularity dice di aver mantenuto il plasma per 19.835 secondi nel tokamak HH70.", "Il record precedente, 18.974 secondi, era del reattore giapponese TRIAM-1M: 2003.", "Il dato è dichiarato dall'azienda, senza verifica indipendente. Non significa energia da fusione a breve."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Soldering_practice_object_for_tokamak_construction%2C_in_park_of_Tsukuba_Expo_Center.jpg/1920px-Soldering_practice_object_for_tokamak_construction%2C_in_park_of_Tsukuba_Expo_Center.jpg", "credito": "Foto: Syced (CC0), modello di tokamak a Tsukuba, di repertorio", "pos": "50% 50%"}],
+ "legenda": "Secondo l'azienda cinese Energy Singularity, il suo tokamak HH70 ha mantenuto un plasma stabile per 19.835 secondi, circa 5,5 ore, superando il record di 18.974 secondi del giapponese TRIAM-1M (2003). Il risultato è annunciato dalla società e non risulta una verifica indipendente; è un traguardo di durata, non un segnale di energia da fusione a breve.\n\nFonte: Live Science. Foto: Syced (CC0), modello di tokamak a Tsukuba, immagine di repertorio.\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#notizie #scienza #fusionenucleare #cina #tecnologia #mondo"
+}
