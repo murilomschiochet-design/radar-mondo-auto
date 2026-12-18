@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "Anton"; src: url("Anton-Regular.ttf"); }
+  @font-face { font-family: "Inter"; src: url("Inter.ttf"); font-weight: 100 900; }
+  :root { --rosso: #e3262f; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1350px; background: #000; overflow: hidden; }
+  body { font-family: "Inter", sans-serif; color: #fff; -webkit-font-smoothing: antialiased; }
+  .tela { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+  .foto { position: absolute; inset: 0; background-size: cover; background-position: center; }
+  .sombra { position: absolute; inset: 0; }
+  .marca { position: absolute; top: 56px; left: 64px; display: flex; align-items: center; gap: 14px;
+           font-weight: 800; font-size: 30px; letter-spacing: .02em; }
+  .marca i { width: 18px; height: 18px; border-radius: 50%; background: var(--rosso); box-shadow: 0 0 0 6px rgba(227,38,47,.25); }
+  .data { position: absolute; top: 48px; right: 64px; background: #fff; color: #000; font-family: "Anton"; font-size: 40px;
+          letter-spacing: .04em; padding: 8px 20px 6px; border-radius: 10px; }
+  .credito { position: absolute; right: 24px; bottom: 18px; font-size: 18px; color: rgba(255,255,255,.55); }
+
+  /* capa */
+  .capa .sombra { background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.25) 35%, rgba(0,0,0,.85) 72%, #000 100%); }
+  .capa h1 { position: absolute; left: 64px; right: 64px; bottom: 250px; font-family: "Anton"; font-weight: 400;
+             font-size: 168px; line-height: .98; text-transform: uppercase; letter-spacing: .005em; }
+  .capa h1 b { color: var(--rosso); font-weight: 400; }
+  .capa .quante { position: absolute; left: 64px; bottom: 150px; font-size: 42px; font-weight: 700; }
+  .capa .quante span { color: var(--rosso); }
+  .capa .scorri { position: absolute; right: 64px; bottom: 150px; font-size: 32px; font-weight: 600; color: rgba(255,255,255,.75); }
+
+  /* notizia */
+  .notizia .sombra { background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 38%, rgba(0,0,0,.88) 62%, #000 100%); }
+  .notizia .corpo { position: absolute; left: 64px; right: 64px; bottom: 150px; }
+  .riga { display: flex; align-items: center; gap: 22px; margin-bottom: 26px; }
+  .num { font-family: "Anton"; font-size: 104px; line-height: .9; color: var(--rosso); }
+  .chip { background: var(--rosso); color: #fff; font-weight: 800; font-size: 34px; padding: 10px 28px 11px; border-radius: 999px;
+          text-transform: uppercase; letter-spacing: .03em; }
+  .notizia h2 { font-weight: 900; font-size: 70px; line-height: 1.04; letter-spacing: -.01em; margin-bottom: 22px; }
+  .notizia p { font-weight: 500; font-size: 38px; line-height: 1.28; color: rgba(255,255,255,.92); }
+  .fonte { position: absolute; left: 64px; bottom: 62px; font-size: 28px; font-weight: 600; color: rgba(255,255,255,.8); }
+  .pag { position: absolute; right: 64px; bottom: 62px; font-size: 28px; font-weight: 700; color: rgba(255,255,255,.6); }
+
+  /* final */
+  .fim { background: #000; display: flex; flex-direction: column; justify-content: center; padding: 0 80px; }
+  .fim .caixa { background: #fff; color: #000; font-weight: 800; font-size: 50px; line-height: 1.22; padding: 26px 34px;
+                border-radius: 14px; margin-bottom: 26px; display: inline-block; }
+  .fim .caixa.piccola { font-weight: 600; font-size: 40px; }
+  .fim .botao { margin-top: 40px; align-self: flex-start; background: var(--rosso); color: #fff; font-weight: 900;
+                font-size: 54px; padding: 22px 46px; border-radius: 999px; }
+  .fim .marca { top: 64px; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+  const d = JSON.parse(decodeURIComponent(location.hash.slice(1)));
+  const esc = s => String(s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const marca = `<div class="marca"><i></i>${esc(d.handle || "@radar_mondo")}</div>`;
+  let h = "";
+  if (d.modo === "capa") {
+    h = `<div class="tela capa"><div class="foto" style="background-image:url('${d.foto}')"></div><div class="sombra"></div>
+      ${marca}<div class="data">${esc(d.data)}</div>
+      <h1>Il <b>mondo</b><br>mentre<br>dormivi</h1>
+      <div class="quante"><span>${d.quante}</span> notizie in 1 minuto</div>
+      <div class="scorri">Scorri →</div>
+      <div class="credito">${esc(d.credito)}</div></div>`;
+  } else if (d.modo === "notizia") {
+    h = `<div class="tela notizia"><div class="foto" style="background-image:url('${d.foto}');background-position:${d.pos || "center"}"></div><div class="sombra"></div>
+      ${marca}<div class="data">${esc(d.data)}</div>
+      <div class="corpo"><div class="riga"><div class="num">${esc(d.num)}</div><div class="chip">${esc(d.chip)}</div></div>
+      <h2>${esc(d.titolo)}</h2><p>${esc(d.frase)}</p></div>
+      <div class="fonte">Fonte: ${esc(d.fonte)}</div><div class="pag">${esc(d.num)}/${esc(d.tot)}</div>
+      <div class="credito">${esc(d.credito)}</div></div>`;
+  } else {
+    h = `<div class="tela fim">${marca}
+      <div><div class="caixa">🌍 Hai appena trovato la pagina che ogni mattina ti racconta cosa è successo nel mondo mentre dormivi.</div></div>
+      <div><div class="caixa piccola">Seguici e attiva le notifiche: l'algoritmo potrebbe non mostrarti più i nostri post.</div></div>
+      <div class="botao">Segui ${esc(d.handle || "@radar_mondo")}</div></div>`;
+  }
+  document.getElementById("app").innerHTML = h;
+  document.fonts.ready.then(() => { document.title = "ok"; });
+</script>
+</body>
+</html>

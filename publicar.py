@@ -123,12 +123,21 @@ def main():
         c = api("POST", f"{uid}/media", tok, media_type="CAROUSEL", children=",".join(filhos), caption=legenda)["id"]
         r["feed"] = publicar_container(tok, uid, c)
         print(" post publicado:", r["feed"])
+    if formato == "resumo" and not r.get("feed"):   # carrossel "Il mondo mentre dormivi" (capa + notícias + final)
+        nomes = sorted(f for f in os.listdir(pasta) if f.startswith("resumo-") and f.endswith(".jpg"))[:10]
+        checar_urls([f"{midia}/{f}" for f in nomes])
+        filhos = [api("POST", f"{uid}/media", tok, image_url=f"{midia}/{f}", is_carousel_item="true")["id"] for f in nomes]
+        for f in filhos:
+            esperar(tok, f, 300)
+        c = api("POST", f"{uid}/media", tok, media_type="CAROUSEL", children=",".join(filhos), caption=legenda)["id"]
+        r["feed"] = publicar_container(tok, uid, c)
+        print(" resumo publicado:", r["feed"])
     if formato == "reel" and not r.get("feed"):
         checar_urls([f"{midia}/capa.jpg"])
         c = subir_reel(tok, uid, os.path.join(pasta, "reel.mp4"), legenda, f"{midia}/capa.jpg")
         r["feed"] = publicar_container(tok, uid, c)
         print(" reel publicado:", r["feed"])
-    if formato in ("post", "reel"):
+    if formato in ("post", "reel", "resumo"):
         r["formato"] = formato
     json.dump(reg, open(REG, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if not r.get("story"):

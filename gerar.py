@@ -14,6 +14,9 @@ import navegador
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 ARTE = os.path.join(BASE, "modelo", "arte.html")
+RESUMO = os.path.join(BASE, "modelo", "resumo.html")   # carrossel "Il mondo mentre dormivi" (18/12)
+DIAS = ["LUN", "MAR", "MER", "GIO", "VEN", "SAB", "DOM"]
+MESI = ["GEN", "FEB", "MAR", "APR", "MAG", "GIU", "LUG", "AGO", "SET", "OTT", "NOV", "DIC"]
 MUSICAS = sorted(os.path.join(BASE, "musica", f) for f in os.listdir(os.path.join(BASE, "musica")) if f.endswith(".mp3"))
 MARCA, HANDLE = "Radar Mondo", "@radar_mondo"
 UA = {"User-Agent": "RadarMondoBot/1.0 (free-image download)"}
@@ -30,6 +33,52 @@ if os.name == "nt":
 def tela(dados, destino_png, w, h):
     url = navegador.url_arquivo(ARTE, urllib.parse.quote(json.dumps(dict(dados, marca=MARCA, handle=HANDLE), ensure_ascii=False)))
     navegador.print_pagina(url, destino_png, w, h)
+
+
+def tela_resumo(dados, destino_jpg):
+    png = destino_jpg[:-4] + ".png"
+    url = navegador.url_arquivo(RESUMO, urllib.parse.quote(json.dumps(dict(dados, handle=HANDLE), ensure_ascii=False)))
+    navegador.print_pagina(url, png, 1080, 1350)
+    jpg(png, destino_jpg)
+
+
+def baixar(foto, destino):
+    try:
+        open(destino, "wb").write(urllib.request.urlopen(urllib.request.Request(foto["url"], headers=UA), timeout=60).read())
+        return destino
+    except Exception as e:
+        print("foto não baixou:", foto.get("url"), str(e)[:80])
+        return None
+
+
+def gerar_resumo(iid, item, pasta):
+    """Carrossel da manhã: capa (foto do assunto mais quente) + 1 slide por notícia (máx. 8) + slide final Segui.
+    Arquivos resumo-00.jpg (capa), resumo-01..N.jpg, resumo-99.jpg (final)."""
+    import datetime as _dt
+    d = _dt.date(int(iid[:4]), int(iid[4:6]), int(iid[6:8]))
+    data = f"{DIAS[d.weekday()]} · {d.day} {MESI[d.month - 1]}"
+    nots = []
+    for i, n in enumerate(item["notizie"][:8]):
+        f = n.get("foto") or {}
+        arq = baixar(f, os.path.join(pasta, f"rfoto{i}.jpg")) if f.get("url") else None
+        if arq:
+            nots.append(dict(n, arquivo=arq))
+        else:
+            print("notícia sem foto, fora do resumo:", n.get("titolo"))
+    if len(nots) < 3:
+        raise SystemExit("resumo com menos de 3 notícias com foto: não publico")
+    capa = item.get("capa") or {}
+    capa_arq = baixar(capa, os.path.join(pasta, "rcapa.jpg")) if capa.get("url") else None
+    if not capa_arq:
+        capa, capa_arq = nots[0]["foto"], nots[0]["arquivo"]
+    tela_resumo({"modo": "capa", "foto": navegador.url_arquivo(capa_arq), "data": data, "quante": len(nots),
+                 "credito": capa.get("credito", "")}, os.path.join(pasta, "resumo-00.jpg"))
+    for i, n in enumerate(nots, 1):
+        tela_resumo({"modo": "notizia", "foto": navegador.url_arquivo(n["arquivo"]), "pos": n["foto"].get("pos", "center"),
+                     "data": data, "num": f"{i:02d}", "tot": f"{len(nots):02d}", "chip": n["chip"], "titolo": n["titolo"],
+                     "frase": n["frase"], "fonte": n["fonte"], "credito": n["foto"].get("credito", "")},
+                    os.path.join(pasta, f"resumo-{i:02d}.jpg"))
+    tela_resumo({"modo": "fim"}, os.path.join(pasta, "resumo-99.jpg"))
 
 
 def jpg(png, destino):
@@ -65,8 +114,8 @@ def main():
     jpg(os.path.join(pasta, "story.png"), os.path.join(pasta, "story.jpg"))
 
     formato = item.get("formato", "story")
-    if formato == "post" and item.get("fatos"):   # 09/12: sem carrossel (flopa); vira reel com as mesmas fotos
-        formato = "reel"
+    if formato == "resumo":
+        gerar_resumo(iid, item, pasta)
     fotos = baixar_fotos(item, pasta) if formato in ("post", "reel", "reel_texto") else []
     if formato in ("post", "reel") and not fotos:
         print("sem foto livre: fica só o story")
