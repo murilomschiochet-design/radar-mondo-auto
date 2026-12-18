@@ -1,0 +1,12 @@
+{
+ "id": "20261218-08",
+ "formato": "reel_texto",
+ "chip": "Hacker",
+ "titulo": "1Password, l'attacco è partito da un finto colloquio di lavoro su LinkedIn",
+ "fontes": ["The Hacker News"],
+ "links": ["https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"],
+ "story": {"blocos": ["💻 1Password: l'attacco hacker è partito da un finto recruiter su LinkedIn che ha inviato a uno sviluppatore un esercizio di programmazione con codice malevolo.", "Il token GitHub rubato ha permesso di copiare repository privati. Il 19 novembre un codice non verificato è andato online per 24 minuti.", "L'azienda: «Abbiamo concluso che i vault cifrati non sono stati sottratti»."]},
+ "reel_blocos": ["💻 Un finto colloquio di lavoro su LinkedIn ha aperto la porta a un attacco hacker a 1Password.", "Lo sviluppatore ha eseguito un esercizio di programmazione con codice malevolo il 14 novembre.", "Il 19 novembre il codice dell'attaccante è andato online per 24 minuti prima del rollback.", "Secondo l'azienda i vault cifrati non sono stati sottratti."],
+ "fotos": [{"url": "https://upload.wikimedia.org/wikipedia/commons/9/95/IDEO-CVC-2019-Rebecca_Wang1.jpg", "credito": "Foto: Rebecca Wang (CC BY 4.0)", "pos": "50% 50%"}],
+ "legenda": "Un finto recruiter su LinkedIn ha contattato uno sviluppatore di 1Password e gli ha inviato un esercizio di programmazione con codice malevolo, eseguito il 14 novembre. Da lì l'attaccante ha rubato un token GitHub e il 19 novembre il suo codice è andato online per 24 minuti prima del rollback. Secondo l'azienda, i vault cifrati non sono stati sottratti.\n\nFonte: The Hacker News\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#notizie #hacker #cybersecurity #tecnologia #1password"
+}
