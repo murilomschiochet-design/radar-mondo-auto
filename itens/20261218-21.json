@@ -1,0 +1,33 @@
+{
+ "id": "20261218-21",
+ "formato": "reel_texto",
+ "chip": "Spazio",
+ "titulo": "Un astrofilo di Roma scopre un pianeta grande come la Terra a 154 anni luce",
+ "fontes": [
+  "ANSA"
+ ],
+ "links": [
+  "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/18/scoperto-da-un-astrofilo-un-pianeta-delle-dimensioni-della-terra_afed6564-1a7a-4e29-a5c7-38ee770a72ff.html"
+ ],
+ "story": {
+  "blocos": [
+   "🔭 Un astrofilo di Roma scopre un pianeta grande come la Terra, a 154 anni luce.",
+   "Si chiama TIC 229759104 b: Federico Velardo lo ha trovato nei dati del telescopio spaziale Tess della Nasa.",
+   "Gira attorno alla sua stella in sole 17 ore e 42 minuti."
+  ]
+ },
+ "reel_blocos": [
+  "🔭 Scoperto da un astrofilo di Roma un pianeta grande come la Terra.",
+  "Si chiama TIC 229759104 b ed è a 154 anni luce da noi.",
+  "Federico Velardo ha ritrovato 963 volte la stessa ombra nei dati del telescopio Tess della Nasa.",
+  "Un giro attorno alla stella dura solo 17 ore e 42 minuti."
+ ],
+ "fotos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Artist%27s_impression_of_an_ultra-short-period_planet.jpg/1920px-Artist%27s_impression_of_an_ultra-short-period_planet.jpg",
+   "credito": "Illustrazione d'archivio: NASA, ESA e A. Schaller (CC BY 4.0)",
+   "pos": "50% 50%"
+  }
+ ],
+ "legenda": "🔭 Un pianeta grande come la Terra, scoperto da un astrofilo romano.\n\nSi chiama TIC 229759104 b, è a 154 anni luce e la scoperta è confermata dal catalogo internazionale Exoplanet. Federico Velardo, astrofilo e astrofotografo di Roma, lo ha trovato analizzando oltre cinque anni di dati del telescopio spaziale Tess della Nasa: \"Ho ritrovato 963 volte la stessa ombra\". Il pianeta orbita attorno a una nana rossa a soli 1,2 milioni di km e compie un giro in 17 ore e 42 minuti. Lo studio è su arXiv e sottoposto alla rivista New Astronomy.\n\nImmagine: illustrazione d'archivio, non il pianeta reale (NASA, ESA e A. Schaller, CC BY 4.0).\n\nFonte: ANSA\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#spazio #astronomia #esopianeti #notizie #mondo"
+}
