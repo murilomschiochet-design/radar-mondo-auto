@@ -1,0 +1,12 @@
+{
+ "id": "20261218-18",
+ "formato": "reel_texto",
+ "chip": "Terremoto",
+ "titulo": "Terremoto di magnitudo 7.2 al largo di Hokkaido, in Giappone",
+ "fontes": ["Euronews"],
+ "links": ["https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan"],
+ "story": {"blocos": ["🌏 Terremoto di magnitudo 7.2 al largo dell'isola di Hokkaido, nel nord del Giappone.", "Secondo l'agenzia meteorologica giapponese, la profondità è di circa 40 km. Nessun allerta tsunami è stato emesso.", "La premier Takaichi: «Possono verificarsi altre scosse di magnitudo simile»."]},
+ "reel_blocos": ["🌏 TERREMOTO IN GIAPPONE: magnitudo 7.2 al largo di Hokkaido.", "Profondità di circa 40 km, secondo l'agenzia meteorologica giapponese (JMA).", "Scossa forte a Betsukai: intensità «upper 5». Nessun allerta tsunami.", "La premier Takaichi: «Possono arrivare altre scosse simili». Danni ancora da verificare."],
+ "fotos": [{"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Japan_Meteorological_Agency_in_2022.jpg/1920px-Japan_Meteorological_Agency_in_2022.jpg", "credito": "Foto: Wikimedia Commons (CC0) — sede dell'agenzia meteorologica giapponese", "pos": "50% 50%"}],
+ "legenda": "🌏 Un terremoto di magnitudo 7.2 ha colpito il mare al largo di Hokkaido, nel nord del Giappone, intorno alle 21:55 ora locale. Secondo l'agenzia meteorologica giapponese la profondità è di circa 40 km e la scossa più forte è stata registrata a Betsukai (intensità «upper 5»). Non è stato emesso alcun allerta tsunami. Non è ancora chiaro se ci siano vittime o danni; la premier Sanae Takaichi ha avvertito che possono verificarsi altre scosse di magnitudo simile.\n\nFonte: Euronews\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora.\n\n#terremoto #giappone #hokkaido #notizie #mondo #ultimora"
+}
