@@ -1,0 +1,24 @@
+{
+ "id": "20261219-07", "formato": "resumo",
+ "capa": {"url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Lampedusa_Nordk%C3%BCste.jpg", "credito": "Foto: de.wikipedia (CC BY-SA 3.0)", "pos": "50% 50%"},
+ "notizie": [
+  {"chip": "Lampedusa", "titolo": "Gommone contro gli scogli a Lampedusa: morti donne e bambini",
+   "frase": "Almeno 15 vittime, 8 donne e 7 minori. In 32 sono stati salvati. Indaga Agrigento.", "fonte": "ANSA",
+   "foto": {"url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Rabbit_islet_%28Isola_dei_Conigli%29_-_Lampedusa_-_3.jpg", "credito": "Foto: Luca Siragusa (CC BY 2.0)", "pos": "50% 50%"}},
+  {"chip": "Mar Nero", "titolo": "Droni colpiscono tre navi al largo della Romania",
+   "frase": "La petroliera Oris Sofi è in fiamme: disperso il comandante. Bucarest non indica chi ha lanciato i droni.", "fonte": "Al Jazeera",
+   "foto": {"url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Musura_Bay%2C_Black_Sea.jpg", "credito": "Foto: Mitica-Misha (pubblico dominio)", "pos": "50% 50%"}},
+  {"chip": "Ucraina x Russia", "titolo": "Ucraina colpisce il ponte di Crimea, dice Mosca",
+   "frase": "Treni sospesi per un po', ha detto il ministero russo dei Trasporti. I danni non sono chiari.", "fonte": "BBC",
+   "foto": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/First_train_-_Crimean_bridge%2805%29.jpg/1920px-First_train_-_Crimean_bridge%2805%29.jpg", "credito": "Foto: GennadyL (CC0)", "pos": "50% 50%"}},
+  {"chip": "Perù", "titolo": "Frana in Perù: salgono a 21 i morti",
+   "frase": "A Huancavelica un canale d'acqua ha ceduto dopo giorni di piogge. Undici i dispersi.", "fonte": "Al Jazeera, Guardian",
+   "foto": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Peruvian_Andes2.jpg/1920px-Peruvian_Andes2.jpg", "credito": "Foto: Peruvian Andes (pubblico dominio)", "pos": "50% 50%"}},
+  {"chip": "Ecuador", "titolo": "Alluvioni in Ecuador: almeno 11 morti",
+   "frase": "Circa 12 i dispersi a San Vicente. Il presidente Noboa ha dichiarato lo stato di emergenza.", "fonte": "France 24",
+   "foto": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2022-10-04a_Wide_view_of_the_city_of_Manta%2C_Ecuador.jpg/1920px-2022-10-04a_Wide_view_of_the_city_of_Manta%2C_Ecuador.jpg", "credito": "Foto: Gordon Leggett (CC BY-SA 4.0)", "pos": "50% 50%"}}
+ ],
+ "fontes": ["ANSA", "Al Jazeera", "BBC", "France 24", "Guardian"],
+ "story": {"blocos": ["☀️ Il mondo mentre dormivi: 5 notizie in 1 minuto.", "Lampedusa, droni al largo della Romania, ponte di Crimea, frana in Perù, alluvioni in Ecuador.", "Le trovi nel post di stamattina 👆"]},
+ "legenda": "☀️ Il mondo mentre dormivi — sabato 19 dicembre.\n\n01 Lampedusa: gommone contro gli scogli, almeno 15 morti tra donne e bambini (ANSA)\n02 Droni colpiscono tre navi al largo della Romania, disperso un comandante (Al Jazeera)\n03 Ucraina colpisce il ponte di Crimea, dice Mosca; treni sospesi (BBC)\n04 Perù: la frana a Huancavelica sale a 21 morti (Al Jazeera)\n05 Ecuador: alluvioni, almeno 11 morti e circa 12 dispersi (France 24)\n\nFonti: ANSA, Al Jazeera, BBC, France 24, Guardian\n\nSeguici @radar_mondo per sapere ogni mattina cosa è successo nel mondo mentre dormivi.\n\n#notizie #mondo #ultimora #lampedusa #perù #ecuador"
+}
