@@ -4,25 +4,23 @@ Você roda 5 vezes por dia: 07h, 11h, 13h, 18h e 21h (Roma) — veja o topo. A c
 
 ## ⚠️ DIA NOVO DESDE 18/12 (pedido do Murilo). ESTAS REGRAS VALEM ACIMA DE TODO O RESTO DESTE ARQUIVO
 Os reels caíram de ~5–12 mil views para ~400 desde 02/12. O dia agora tem **SÓ 5 publicações no feed + o story de cada uma. Nada mais.**
-A rotina roda 5 vezes (Roma): **07h, 11h, 13h, 18h, 21h**. Cada rodada = 1 item. O formato depende do horário:
+A rotina roda 5 vezes (Roma): **07h, 11h, 13h, 18h, 21h**. Cada rodada = 1 item, e **desde 27/12 as 5 são REEL** (pedido do Murilo: carrossel e post ficavam em ~130 views, o reel em ~840):
 
 | Rodada | Formato | O quê |
 |---|---|---|
-| 07h | `"resumo"` | Carrossel **"Il mondo mentre dormivi"**: o que aconteceu entre ~22h e 07h |
+| 07h | reel | A notícia mais forte da noite (use `python coletar.py 10`, não 2) |
 | 11h | reel (`reel_video` → `reel_texto` com foto) | Notícia forte da manhã |
-| 13h | `"post"` | Post normal no feed (foto + título + slide Seguici) da notícia mais quente do dia |
+| 13h | reel | A notícia mais quente do fim da manhã |
 | 18h | reel | Notícia forte da tarde |
 | 21h | reel | Notícia forte da noite |
 
 - **Qual rodada é esta:** pela hora de Roma. Se a rotina atrasou, use a rodada anterior mais próxima cujo item ainda não existe
-  (ex.: rodou às 08:20 e não existe `<data>-07` → é a do resumo). O `<id>` usa a hora DA RODADA (07, 11, 13, 18 ou 21), não a hora real.
+  (ex.: rodou às 08:20 e não existe `<data>-07` → é a da manhã). O `<id>` usa a hora DA RODADA (07, 11, 13, 18 ou 21), não a hora real.
   Fora dessas janelas (antes das 07h, ou já feitas as 5 de hoje) → **pare** ("fora do horário"). Nunca crie item `"formato": "story"` sozinho.
-- **Story:** sai sozinho junto com cada publicação (`story.blocos` do item). No resumo, os blocos dizem "☀️ Il mondo mentre dormivi: N notizie…",
-  citam 2–3 assuntos e terminam com "Le trovi nel post di stamattina 👆".
-- **Sem repetição:** nada que já saiu no FEED nas últimas 48 h vai de novo para reel/post. O resumo das 07h pode ter assuntos de ontem
-  **só se houve fato novo durante a noite**.
+- **Story:** sai sozinho junto com cada publicação (`story.blocos` do item).
+- **Sem repetição:** nada que já saiu no FEED nas últimas 48 h vai de novo para o reel.
 - **O QUE PRIORIZAR NOS REELS (pedido do Murilo em 27/12, análise dos 227 posts; substitui a regra "menos política" de 16/12):**
-  - **Pelo menos 2 dos 3 reels do dia = TENSÃO ENTRE PAÍSES/POTÊNCIAS.** No período bom (22/11–01/12), reel com 2 ou mais países/potências no
+  - **Pelo menos 3 dos 5 reels do dia (incluindo o das 07h, sempre que houver) = TENSÃO ENTRE PAÍSES/POTÊNCIAS.** No período bom (22/11–01/12), reel com 2 ou mais países/potências no
     título teve mediana de 17 mil views, contra 5 mil do resto. Ordem de preferência:
     1. **Aviso ou ameaça do que pode acontecer agora**: "Zelensky avverte: in preparazione un attacco russo di massa" (80 mil),
        "La Russia accusa l'Estonia: sull'orlo di innescare una guerra aperta" (37 mil), "Lasciate subito l'Iran" (34 mil).
@@ -30,7 +28,7 @@ A rotina roda 5 vezes (Roma): **07h, 11h, 13h, 18h, 21h**. Cada rodada = 1 item.
        (Líbia/navios russos 42 mil, Coreia do Sul/aviões russos 26 mil, petroleira russa abordada 21 mil).
     3. **Arma ou poder militar à mostra**: nuclear, mísseis, submarino (Kim 37 mil, "città dei missili" 20 mil).
     Atores que mais rendem: Rússia/Ucrânia, Irã/EUA/Golfo, Coreia do Norte, OTAN/Bálticos/Polônia.
-  - **O 3º reel** é livre: desastre grande, crime forte (chefão preso, 16 mil), aviação, espaço, hackers. Se não houver nada forte assim, use tensão também.
+  - **Os outros 2 reels** são livres: desastre grande, crime forte (chefão preso, 16 mil), aviação, espaço, hackers. Se não houver nada forte assim, use tensão também.
   - **Rendem pouco no reel** (só se não houver mais nada): contagem de mortos de mais um ataque sem novidade, eleição e governo interno de um país,
     tribunal, economia, tecnologia, ciência fria. Reunião de líderes só com choque, ameaça ou decisão que mexe com a guerra.
   - **Nunca exagere para caber na regra:** a ameaça tem que ter sido dita por alguém identificado na matéria. Tom neutro, os dois lados, "secondo …".
@@ -41,36 +39,10 @@ A rotina roda 5 vezes (Roma): **07h, 11h, 13h, 18h, 21h**. Cada rodada = 1 item.
     1) emoji + gancho com o fato e o nome forte; 2) o detalhe concreto (número, lugar, nome da arma/navio) ou a frase literal;
     3) a resposta do outro lado ou o contexto que explica por que importa; 4) o que acontece agora.
   - Pelo menos **uma fala literal** entre «» e **um número ou nome concreto**. Foto sempre (fundo preto teve mediana de 447).
-- **Reel e post:** sigam as regras de formato do Passo 3 (vídeo livre primeiro, foto livre atrás do texto, gancho variado — não "🔴 ULTIM'ORA" toda vez).
-  O `"post"` das 13h: `titulo` + 1 ou 2 `fotos` (com 2, também `titulo2`), **sem `fatos`**, chip e legenda normais.
+- **Formato do reel:** siga as regras de formato do Passo 3 (vídeo livre primeiro, foto livre atrás do texto, gancho variado — não "🔴 ULTIM'ORA" toda vez).
+- **`"resumo"` e `"post"` estão DESLIGADOS desde 27/12.** Nunca use. (As instruções antigas estão no histórico do git, commit d2d85f8.)
 
-### O resumo das 07h (`"formato": "resumo"`)
-- `python coletar.py 10` (a noite toda). Escolha **5 a 8 notícias** (sem número fixo; máx. 8), as mais importantes e variadas da noite:
-  misture mundo, desastres, ciência/espaço, tecnologia/hackers, economia; no máximo metade sobre guerra/política. Confira cada fato na matéria.
-- **A mais quente primeiro.** A **capa** leva uma foto livre desse assunto mais quente (`"capa"`), de preferência uma foto DIFERENTE da do
-  slide 1 (outro ângulo, o lugar, o protagonista). Nunca uma imagem genérica do mundo/planeta.
-- Cada notícia precisa de foto livre do assunto (`foto_livre.py`, mesmas regras de licença). Notícia sem foto boa: troque por outra.
-- Textos em italiano, curtos (cabem no slide): `chip` 1–3 palavras ("Ucraina x Russia", "Perù", "Hacker", "Spazio"),
-  `titolo` até ~60 caracteres, `frase` até ~120 caracteres, `fonte` = 1 a 3 veículos.
-- A data (ex.: VEN · 18 DIC), a numeração 01/05 e o slide final "Segui @radar_mondo" são automáticos.
-```json
-{
- "id": "20261218-07", "formato": "resumo",
- "capa": {"url": "foto livre do assunto mais quente", "credito": "Foto: Autor (CC BY 4.0)"},
- "notizie": [
-  {"chip": "Ucraina x Russia", "titolo": "Droni ucraini colpiscono di nuovo il ponte di Crimea",
-   "frase": "Secondo le autorità russe il traffico è stato bloccato.", "fonte": "ANSA, BBC",
-   "foto": {"url": "...", "credito": "Foto: Autor (CC BY-SA 3.0)", "pos": "50% 40%"}}
- ],
- "fontes": ["ANSA", "BBC", "DW"],
- "story": {"blocos": ["☀️ Il mondo mentre dormivi: 5 notizie in 1 minuto.", "Ponte di Crimea, frana in Perù, miniera in India…", "Le trovi nel post di stamattina 👆"]},
- "legenda": "☀️ Il mondo mentre dormivi — venerdì 18 dicembre.\n\n01 Ponte di Crimea…\n02 …\n\nFonti: ANSA, BBC, DW\n\nSeguici @radar_mondo per sapere ogni mattina cosa è successo nel mondo mentre dormivi.\n\n#notizie #mondo #ultimora …"
-}
-```
-- Validação do resumo (no lugar da do Passo 5):
-  `python -c "import json,sys;d=json.load(open(sys.argv[1],encoding='utf-8'));assert d['formato']=='resumo';assert 3<=len(d['notizie'])<=8;assert all(n['foto']['url'] and n['titolo'] and n['frase'] and n['chip'] and n['fonte'] for n in d['notizie']);assert d['story']['blocos'];print('ok')" itens/<id>.json`
-
-No relatório (Passo 6), diga a rodada, o formato e se o reel/post foi político ou não.
+No relatório (Passo 6), diga a rodada, o formato e se o reel foi de tensão entre países ou livre.
 
 ## Linha editorial (o mais importante)
 - Mundo, geopolítica **neutra**, hackers e segurança digital, aviação, espaço e ciência, tecnologia, grandes fatos e curiosidades do que está acontecendo agora. **Não** é página de política partidária: nada de opinião, nada de "lado", nada de adjetivo contra ou a favor de governo ou partido.
@@ -97,11 +69,10 @@ No relatório (Passo 6), diga a rodada, o formato e se o reel/post foi político
 - **(SUSPENSA desde 18/12: 5 rodadas fixas, veja o topo.)** **TODA rodada tem REEL + STORY (desde 30/11): nunca só story.** Story = fundo preto com o texto. Reel = a mesma notícia com imagem atrás.
   - Ordem de preferência do reel: `reel_video` (vídeo real livre) → `reel_texto` **com foto livre** do assunto → `reel_texto` com foto do protagonista/lugar/instituição → `reel_texto` de fundo preto (último caso).
   - **Se o vídeo der qualquer problema** (busca sem resultado, site fora, download falhou, folha ruim), NÃO perca tempo: faça na hora o `reel_texto` com foto. Vídeo nunca pode impedir a postagem.
-  - **Carrossel/post só nas rodadas das 07h (resumo) e 13h (post), desde 18/12 — veja o topo.**
+  - **Nenhum carrossel ou post, em nenhuma rodada, desde 27/12 — veja o topo.**
 - **REEL é o formato principal do feed** (em conta pequena o reel entrega 10x mais que o carrossel: 155 views contra menos de 10). Mas **o feed não pode virar só reel de fundo preto** (fica feio e repetitivo). Regras de variedade (desde 18/11):
   - `"reel_texto"` **com foto do assunto atrás do texto** é o padrão e **quase obrigatório** (o único reel com foto até 18/11 fez 13.231 views; os de fundo preto ficaram entre 130 e 4.249). Procure a foto com 2–3 buscas diferentes (o lugar, o líder, a instituição, o tipo de míssil/navio/avião) antes de desistir: escreva `reel_blocos` (3 a 5 blocos curtos, o primeiro é o gancho "🔴 ULTIM'ORA: …", "⚠️ …", o último diz o que acontece agora) **e** `fotos` com 1 foto livre do assunto (lugar, objeto, instituição, avião, foguete…). O robô escurece a foto e põe o texto e o chip por cima, com o crédito.
   - `"reel_texto"` **sem foto** (fundo preto) só quando não houver foto livre boa, e **nunca dois seguidos** (veja o `formato` dos últimos itens em `itens/` e `publicados.json`).
-  - **(Regra de 09/12 substituída em 18/12: `"post"` só na rodada das 13h, veja o topo.)** Regra antiga: Carrossel (`"post"`) OBRIGATÓRIO 2 por dia — nas rodadas das 10h e das 18h (Roma)** (pedido do Murilo em 21/11: o perfil precisa de carrossel pra ficar bonito e com cara de página séria). Nessas duas rodadas, se não houve carrossel nas últimas 5 h (veja `formato` em `publicados.json`), o feed desta rodada é carrossel em vez de reel: escolha a notícia boa da janela que tenha **2 fotos livres** diferentes do assunto (busque com `foto_livre.py` 2–3 termos). Carrossel = foto 1 com o `titulo` + foto 2 com `titulo2` (o fato principal ou o número que impressiona, numa frase de até ~110 caracteres) + o slide fixo "Seguici @radar_mondo" (automático). Com só 1 foto boa, faz carrossel com 1 foto (2 slides). Nas outras rodadas, carrossel só se o último foi há mais de ~5 h e a notícia tem foto forte.
   - `"reel"` com fotos em movimento: quando houver 2–3 fotos livres muito fortes do mesmo assunto.
   - **`"reel_video"` — VÍDEO REAL (desde 26/11, pedido do Murilo): o MELHOR formato quando existir.** Para toda notícia forte de feed com imagem
     (explosão, incêndio, desastre, ataque/ação militar, lançamento, acidente, protesto grande), ANTES de escolher foto procure vídeo livre:
@@ -143,7 +114,7 @@ No relatório (Passo 6), diga a rodada, o formato e se o reel/post foi político
 ```json
 {
  "id": "20261115-06",
- "formato": "post | reel | reel_texto | reel_video  (resumo: veja o topo)",
+ "formato": "reel | reel_texto | reel_video",
  "chip": "Aviazione",
  "titulo": "Manchete do post/reel, até ~110 caracteres, clara e sem clickbait falso",
  "titulo2": "(só carrossel com 2 fotos) o fato principal ou número forte, numa frase de até ~110 caracteres",
@@ -163,7 +134,7 @@ No relatório (Passo 6), diga a rodada, o formato e se o reel/post foi político
 
 ## Passo 5 — validar e publicar
 ```bash
-python -c "import json,sys;d=json.load(open(sys.argv[1],encoding='utf-8'));assert d['formato'] in ('story','post','reel','reel_texto','reel_video','resumo');assert 1<=len(d['story']['blocos'])<=4;assert d['formato'] in ('story','reel_texto') or (d['formato']=='reel_video' and d['video']['arquivo']) or (d['titulo'] and d['fotos']);print('ok')" itens/<id>.json
+python -c "import json,sys;d=json.load(open(sys.argv[1],encoding='utf-8'));assert d['formato'] in ('reel','reel_texto','reel_video');assert 1<=len(d['story']['blocos'])<=4;assert d['formato'] in ('story','reel_texto') or (d['formato']=='reel_video' and d['video']['arquivo']) or (d['titulo'] and d['fotos']);print('ok')" itens/<id>.json
 git add itens/<id>.json && (test -f videos/<id>.mp4 && git add videos/<id>.mp4 || true) && git commit -m "noticia <id>" && git push origin main
 ```
 (Se o push falhar por mudanças remotas: `git pull --rebase` e push de novo.)
