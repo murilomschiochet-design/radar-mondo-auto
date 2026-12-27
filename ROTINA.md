@@ -21,9 +21,26 @@ A rotina roda 5 vezes (Roma): **07h, 11h, 13h, 18h, 21h**. Cada rodada = 1 item.
   citam 2–3 assuntos e terminam com "Le trovi nel post di stamattina 👆".
 - **Sem repetição:** nada que já saiu no FEED nas últimas 48 h vai de novo para reel/post. O resumo das 07h pode ter assuntos de ontem
   **só se houve fato novo durante a noite**.
-- **Menos política no feed:** dos 3 reels + post do dia, pelo menos 2 SEM política (espaço, aviação, hackers, ciência, tecnologia,
-  desastres naturais, clima, grandes acidentes, curiosidades). Eleição, partido, governo/ministro declarando, parlamento, lei, tribunal,
-  cúpula de líderes e imigração NUNCA em reel/post (podem entrar no resumo). Guerra/ação militar: no máximo 1 reel por dia, como fato visível.
+- **O QUE PRIORIZAR NOS REELS (pedido do Murilo em 27/12, análise dos 227 posts; substitui a regra "menos política" de 16/12):**
+  - **Pelo menos 2 dos 3 reels do dia = TENSÃO ENTRE PAÍSES/POTÊNCIAS.** No período bom (22/11–01/12), reel com 2 ou mais países/potências no
+    título teve mediana de 17 mil views, contra 5 mil do resto. Ordem de preferência:
+    1. **Aviso ou ameaça do que pode acontecer agora**: "Zelensky avverte: in preparazione un attacco russo di massa" (80 mil),
+       "La Russia accusa l'Estonia: sull'orlo di innescare una guerra aperta" (37 mil), "Lasciate subito l'Iran" (34 mil).
+    2. **Um país age contra outro**: navio abordado ou atingido, bloqueio, caças que decolam, fronteira fechada, drone ou míssil que cai em outro país
+       (Líbia/navios russos 42 mil, Coreia do Sul/aviões russos 26 mil, petroleira russa abordada 21 mil).
+    3. **Arma ou poder militar à mostra**: nuclear, mísseis, submarino (Kim 37 mil, "città dei missili" 20 mil).
+    Atores que mais rendem: Rússia/Ucrânia, Irã/EUA/Golfo, Coreia do Norte, OTAN/Bálticos/Polônia.
+  - **O 3º reel** é livre: desastre grande, crime forte (chefão preso, 16 mil), aviação, espaço, hackers. Se não houver nada forte assim, use tensão também.
+  - **Rendem pouco no reel** (só se não houver mais nada): contagem de mortos de mais um ataque sem novidade, eleição e governo interno de um país,
+    tribunal, economia, tecnologia, ciência fria. Reunião de líderes só com choque, ameaça ou decisão que mexe com a guerra.
+  - **Nunca exagere para caber na regra:** a ameaça tem que ter sido dita por alguém identificado na matéria. Tom neutro, os dois lados, "secondo …".
+    Se não houve nada tenso de verdade, dê a melhor notícia da janela.
+- **COMO ESCREVER O REEL (o que os 14 maiores têm em comum):**
+  - `titulo` de 80 a 100 caracteres: QUEM (país/líder) + ação ou ameaça + contra quem, com a frase literal curta entre «» quando existir.
+  - `reel_blocos`: 4 blocos (5 no máximo), 330 a 480 caracteres somados (mediana de 18 mil views contra 5 mil dos textos mais curtos):
+    1) emoji + gancho com o fato e o nome forte; 2) o detalhe concreto (número, lugar, nome da arma/navio) ou a frase literal;
+    3) a resposta do outro lado ou o contexto que explica por que importa; 4) o que acontece agora.
+  - Pelo menos **uma fala literal** entre «» e **um número ou nome concreto**. Foto sempre (fundo preto teve mediana de 447).
 - **Reel e post:** sigam as regras de formato do Passo 3 (vídeo livre primeiro, foto livre atrás do texto, gancho variado — não "🔴 ULTIM'ORA" toda vez).
   O `"post"` das 13h: `titulo` + 1 ou 2 `fotos` (com 2, também `titulo2`), **sem `fatos`**, chip e legenda normais.
 
