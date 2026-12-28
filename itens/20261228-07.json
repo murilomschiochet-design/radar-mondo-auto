@@ -1,0 +1,26 @@
+{
+ "id": "20261228-07",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Trump non firma la stretta sui chip: «Danneggia i rapporti con la Cina». Pechino minaccia ritorsioni",
+ "fontes": ["ANSA", "Euronews"],
+ "links": [
+  "https://www.ansa.it/sito/notizie/mondo/2026/12/27/trump-avverte-con-la-stretta-sui-chip-inevitabile-attacco-cinese-a-taiwan_d9597234-17bf-48bd-803c-92bdfdf314c0.html",
+  "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
+ ],
+ "story": {
+  "blocos": [
+   "⚠️ Usa-Cina: Trump non firma la legge sul controllo dei chip, ma non la blocca. Entrerà in vigore il 1° gennaio.",
+   "Trump: «Danneggia seriamente il nostro rapporto con la Cina». Il Congresso l'aveva approvata all'unanimità.",
+   "Pechino ha protestato e avverte: agirà per difendere i propri interessi."
+  ]
+ },
+ "reel_blocos": [
+  "⚠️ Usa-Cina, scontro sui chip: Trump non firma l'Export Controls Modernization Act, ma lascia che diventi legge il 1° gennaio.",
+  "Trump: «Danneggia seriamente il nostro rapporto con la Cina». Secondo Axios, avrebbe scritto che con la stretta un attacco cinese a Taiwan sarebbe «inevitabile».",
+  "Il Congresso l'aveva approvata all'unanimità, dopo le polemiche sui chip Nvidia arrivati in Cina. Pechino ha protestato e, secondo il suo ministero del Commercio, difenderà i propri interessi.",
+  "Cosa succede adesso: la legge scatta il 1° gennaio, la Casa Bianca prepara una propria regola di tracciamento."
+ ],
+ "fotos": [{"url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/2005_Taipei_101.jpg", "credito": "Foto: Syced (CC0)", "pos": "50% 40%"}],
+ "legenda": "Trump ha annunciato che non firmerà la legge sul controllo dell'export di chip avanzati, ma non la bloccherà: entrerà in vigore il 1° gennaio. Il Congresso l'aveva approvata all'unanimità. Pechino ha protestato e minaccia di difendere i propri interessi. La citazione sull'attacco a Taiwan è riportata da Axios.\n\nFonte: ANSA, Euronews\n\n#usa #cina #taiwan #chip #notizie #mondo\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
