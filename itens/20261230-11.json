@@ -1,0 +1,35 @@
+{
+ "id": "20261230-11",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Gli Houthi dicono di aver colpito impianti energetici in Arabia Saudita e intimano: «evacuate i porti del Mar Rosso»",
+ "fontes": [
+  "France24",
+  "Reuters"
+ ],
+ "links": [
+  "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+  "https://www.usnews.com/news/world/articles/2026-12-29/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia"
+ ],
+ "story": {
+  "blocos": [
+   "⚠️ Gli Houthi dello Yemen affermano di aver attaccato impianti energetici in Arabia Saudita e chiedono di evacuare i porti del Mar Rosso.",
+   "Una petroliera è stata colpita da un proiettile non identificato alla raffineria Aramco di Jazan, secondo l'agenzia britannica UKMTO. Equipaggio illeso.",
+   "Riad non ha confermato le rivendicazioni degli Houthi."
+  ]
+ },
+ "reel_blocos": [
+  "⚠️ Gli Houthi dello Yemen dicono di aver attaccato impianti energetici in Arabia Saudita e chiedono di evacuare i porti del Mar Rosso.",
+  "Secondo il portavoce Yahya Saree, nel mirino depositi a Najran e Jazan, una stazione di pompaggio Aramco a est di Yanbu e l'aeroporto di Abha. Avvertiti sette porti, tra cui Jeddah, Yanbu e Neom.",
+  "Una petroliera è stata colpita da un proiettile non identificato alla raffineria di Jazan, secondo l'agenzia britannica UKMTO: equipaggio illeso. Riad non ha confermato le rivendicazioni.",
+  "Gli Houthi parlano di rappresaglia per i raid della coalizione guidata dai sauditi su impianti petroliferi in Yemen. Gli scontri si sono intensificati da settembre."
+ ],
+ "fotos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Jeddah_Islamic_Port.jpg/1920px-Jeddah_Islamic_Port.jpg",
+   "credito": "Foto d'archivio: Meshari Alawfi (CC BY 4.0)",
+   "pos": "50% 50%"
+  }
+ ],
+ "legenda": "Gli Houthi dello Yemen affermano di aver attaccato impianti energetici in Arabia Saudita e invitano a evacuare sette porti del Mar Rosso. Una petroliera è stata colpita alla raffineria di Jazan, secondo l'agenzia britannica UKMTO; l'equipaggio è illeso. Riad non ha confermato le rivendicazioni.\n\nFonte: France24, Reuters\nFoto d'archivio: Meshari Alawfi (CC BY 4.0)\n\n#notizie #mondo #ultimora #houthi #arabiasaudita #marrosso\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
