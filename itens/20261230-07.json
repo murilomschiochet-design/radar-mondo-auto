@@ -1,0 +1,36 @@
+{
+ "id": "20261230-07",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Missili russi su Kiev poche ore prima della tregua di Capodanno, dopo l'allarme di Zelensky sui «70 missili» pronti",
+ "fontes": [
+  "France24",
+  "DW",
+  "ANSA"
+ ],
+ "links": [
+  "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+  "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_60f0fe30-2dcc-48e4-8dd9-f26a82b03bf1.html"
+ ],
+ "story": {
+  "blocos": [
+   "🔴 Missili russi su Kiev poco dopo la mezzanotte, a poche ore dalla tregua di Capodanno mediata dagli Usa.",
+   "Secondo l'aeronautica ucraina erano missili balistici. Il sindaco Klitschko parla di colpi in due siti sulla riva orientale del Dnipro.",
+   "Per l'ANSA un morto e quattro feriti. La tregua di 48 ore dovrebbe iniziare mercoledì sera. Nessuna dichiarazione ufficiale russa nelle fonti consultate."
+  ]
+ },
+ "reel_blocos": [
+  "🔴 Missili russi su Kiev poco dopo la mezzanotte, a poche ore dall'inizio della tregua di Capodanno mediata dagli Usa.",
+  "Secondo l'aeronautica ucraina erano missili balistici, difficili da intercettare per la carenza di difese occidentali. I giornalisti dell'AFP hanno sentito almeno quattro forti esplosioni.",
+  "Il sindaco Vitali Klitschko parla di colpi in due siti sulla riva orientale del Dnipro. L'ANSA riporta un morto e quattro feriti. Poche ore prima Zelensky aveva avvertito: Mosca ha «70 missili» pronti.",
+  "La tregua di 48 ore dovrebbe scattare mercoledì sera. Nessun progresso verso un cessate il fuoco duraturo, e nessuna replica ufficiale di Mosca."
+ ],
+ "fotos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2017_-_%D0%9A%D0%B8%D1%97%D0%B2_-_%D0%A1%D0%B2%D1%96%D1%82%D0%B0%D0%BD%D0%BE%D0%BA_%D0%BD%D0%B0%D0%B4_%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BC.jpg/1920px-2017_-_%D0%9A%D0%B8%D1%97%D0%B2_-_%D0%A1%D0%B2%D1%96%D1%82%D0%B0%D0%BD%D0%BE%D0%BA_%D0%BD%D0%B0%D0%B4_%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BC.jpg",
+   "credito": "Foto: Moahim (CC BY-SA 4.0)",
+   "pos": "50% 50%"
+  }
+ ],
+ "legenda": "Missili russi su Kiev poco dopo la mezzanotte, poche ore prima della tregua di Capodanno di 48 ore mediata dagli Usa. Secondo l'aeronautica ucraina erano missili balistici; il sindaco Klitschko parla di due siti colpiti sulla riva orientale del Dnipro. L'ANSA riporta un morto e quattro feriti. Nessuna replica ufficiale di Mosca nelle fonti consultate.\n\nFonte: France24, DW, ANSA\nFoto: Moahim (CC BY-SA 4.0)\n\n#notizie #mondo #ultimora #ucraina #russia #kiev\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
