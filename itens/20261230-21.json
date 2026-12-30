@@ -1,0 +1,32 @@
+{
+ "id": "20261230-21",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Cuba, Reuters: Israele avvisò Trump nel 2025 di droni iraniani a L'Avana. Netanyahu: «fake news». Díaz-Canel: «ridicolo»",
+ "fontes": ["Al Jazeera", "Reuters", "France24"],
+ "links": [
+  "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba",
+  "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us"
+ ],
+ "story": {
+  "blocos": [
+   "⚠️ Secondo Reuters, nel giugno 2025 l'intelligence israeliana avrebbe informato gli Usa di droni iraniani consegnati a Cuba.",
+   "Tra i possibili obiettivi, la residenza di Trump a Mar-a-Lago. Due fonti: l'intelligence Usa non ha confermato le informazioni.",
+   "Netanyahu: «completamente fake news». Díaz-Canel: accuse «ridicole»."
+  ]
+ },
+ "reel_blocos": [
+  "⚠️ Cuba, Reuters: nel giugno 2025 l'intelligence israeliana avrebbe avvisato gli Usa di droni forniti dall'Iran a L'Avana e di un loro possibile uso in un attacco.",
+  "Secondo tre fonti citate da Reuters, tra i possibili obiettivi c'era anche Mar-a-Lago, la residenza di Trump in Florida. Non è chiaro come l'Iran potesse lanciare un attacco da Cuba.",
+  "Due fonti dicono che l'intelligence Usa non ha confermato le informazioni israeliane, pur ritenendo che Cuba cercasse tecnologia iraniana. Netanyahu: «completamente fake news». Díaz-Canel: «ridicolo».",
+  "Washington ha citato questa minaccia per giustificare il raid all'Avana, ma finora non ha fornito prove di un piano offensivo. Cuba nega di rappresentare un pericolo."
+ ],
+ "fotos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Havana_-_Cuba_-_2894.jpg/1920px-Havana_-_Cuba_-_2894.jpg",
+   "credito": "Foto: Jorge Royan (CC BY-SA 3.0)",
+   "pos": "50% 50%"
+  }
+ ],
+ "legenda": "Secondo un'inchiesta Reuters, nel giugno 2025 l'intelligence israeliana avrebbe informato gli Usa di droni iraniani consegnati a Cuba. L'amministrazione Trump ha citato la minaccia per il raid all'Avana, ma non ha mostrato prove di un piano offensivo. Netanyahu: «fake news»; Díaz-Canel: «ridicolo».\n\nFonte: Al Jazeera, Reuters, France24\nFoto: Jorge Royan (CC BY-SA 3.0)\n\n#notizie #mondo #ultimora #cuba #iran #trump\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
