@@ -1,0 +1,28 @@
+{
+ "id": "20261231-13",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Tregua di Capodanno, Mosca accusa Kiev di 420 violazioni in 12 ore. Intanto nuovo scambio: 350 prigionieri per parte",
+ "fontes": ["ANSA", "France24", "BBC"],
+ "links": [
+  "https://www.ansa.it/sito/notizie/mondo/2026/12/31/mosca-denuncia-sporadiche-violazioni-ucraine-del-cessate-il-fuoco_4f7aff4a-8e82-4ec0-a8ca-fdc1c1485834.html",
+  "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
+ ],
+ "story": {
+  "blocos": [
+   "⚠️ Tregua di Capodanno tra Russia e Ucraina: il ministero della Difesa russo denuncia 420 violazioni ucraine in 12 ore.",
+   "Tra queste 13 attacchi con artiglieria e mortai. Mosca precisa però che l'intensità degli scontri è calata lungo il fronte.",
+   "Intanto nuovo scambio di prigionieri: 350 per parte. Il comando Usa in Europa: monitoraggio in corso."
+  ]
+ },
+ "reel_blocos": [
+  "⚠️ Tregua di Capodanno tra Russia e Ucraina: Mosca accusa Kiev di 420 violazioni nelle prime 12 ore.",
+  "Secondo il ministero della Difesa russo, tra queste ci sono 13 attacchi con artiglieria e mortai. Mosca dice che le sue forze «rispettano rigorosamente» la tregua.",
+  "Sempre per Mosca, però, l'intensità degli scontri è diminuita lungo tutto il fronte. Le accuse non sono verificate in modo indipendente. Il comando Usa in Europa (EUCOM) parla di una tregua «in vigore» e di un meccanismo di monitoraggio in preparazione.",
+  "Oggi nuovo scambio: 350 prigionieri per parte. Zelensky: «Dobbiamo riportare tutti a casa». Altro scambio da 500 per parte atteso verso il 7 gennaio."
+ ],
+ "fotos": [
+  {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Moscow_-_2026_-_Kremlin_Wall_between_the_Vodovzvodnaya_and_the_Annunciation_Towers.jpg/1920px-Moscow_-_2026_-_Kremlin_Wall_between_the_Vodovzvodnaya_and_the_Annunciation_Towers.jpg", "credito": "Foto d'archivio: Юрий Д.К. (CC BY 4.0)", "pos": "50% 50%"}
+ ],
+ "legenda": "È in vigore la tregua di Capodanno tra Russia e Ucraina. Il ministero della Difesa russo denuncia 420 violazioni ucraine nelle prime 12 ore (13 attacchi con artiglieria e mortai), ma parla anche di un calo generale degli scontri. Le accuse non sono verificate in modo indipendente. Nuovo scambio di prigionieri: 350 per parte.\n\nFonte: ANSA, France24, BBC\nFoto d'archivio: Юрий Д.К. (CC BY 4.0)\n\n#notizie #mondo #ultimora #russia #ucraina #tregua\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
