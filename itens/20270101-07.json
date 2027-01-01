@@ -1,0 +1,17 @@
+{
+ "id": "20270101-07",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Trump: «Immagino che i Castro se ne andranno da Cuba». Kim Jong Un scrive all'Avana: «Difenda la sovranità»",
+ "fontes": ["ANSA", "Al Jazeera"],
+ "links": ["https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/trump-la-famiglia-castro-immagino-che-lascera-cuba_20494711-32b2-47e4-8b69-94e1dcbf0c95.html", "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes"],
+ "story": {"blocos": ["🌍 Cuba, Trump a Mar-a-Lago: «Immagino che i Castro se ne andranno». E aggiunge: «Tutte le opzioni sono sul tavolo».", "Kim Jong Un scrive a Díaz-Canel: Cuba difenda «la sovranità e la sicurezza» dopo il raid Usa.", "Secondo ANSA, Trump non ha risposto se l'isola possa essere «liberata» senza truppe."]},
+ "reel_blocos": [
+  "🌍 Trump su Cuba: «Immagino che i Castro se ne andranno». Poi: «Tutte le opzioni sono sul tavolo».",
+  "Lo ha detto ai giornalisti a Mar-a-Lago, pochi giorni dopo l'attacco Usa al cantiere navale del porto dell'Avana. Sulla possibilità di «liberare» l'isola senza truppe, nessuna risposta diretta.",
+  "Intanto Kim Jong Un scrive al presidente Díaz-Canel: Cuba deve «salvaguardare sovranità e sicurezza». Il leader nordcoreano definisce l'attacco Usa «aggressivo e barbaro».",
+  "L'Avana nega di sviluppare armi offensive. Cuba ha chiesto una riunione d'urgenza del Consiglio di sicurezza Onu, con il sostegno di Russia e Cina."
+ ],
+ "fotos": [{"url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Kim_Jong-un_April_2019_%28cropped%29.jpg", "credito": "Foto: Presidential Press and Information Office (CC BY 4.0)", "pos": "50% 30%"}],
+ "legenda": "Trump a Mar-a-Lago: «Immagino che i Castro se ne andranno», «tutte le opzioni sono sul tavolo». Kim Jong Un scrive a Díaz-Canel dopo l'attacco Usa all'Avana: Cuba difenda la sovranità. L'Avana nega di avere armi offensive e ha chiesto una riunione d'urgenza all'Onu con Russia e Cina.\n\nFonte: ANSA, Al Jazeera\n\n#notizie #mondo #ultimora #cuba #trump #kimjongun\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
