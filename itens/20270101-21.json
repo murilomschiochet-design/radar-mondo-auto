@@ -1,0 +1,19 @@
+{
+ "id": "20270101-21",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Israele in «massima allerta» per un possibile attacco Usa all'Iran. Londra ritira il personale dall'ambasciata a Teheran",
+ "fontes": ["ANSA", "Channel 12", "BBC"],
+ "links": ["https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/channel-12-israele-in-massima-allerta-per-un-possibile-attacco-usa-a-iran_88d92ed7-110a-4209-ae28-55b1fd4d895f.html", "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/gb-ritirato-il-personale-dellambasciata-in-iran-per-motivi-di-sicurezza_65e82283-0aa2-4316-bc91-f640bea9078e.html"],
+ "story": {"blocos": ["⚠️ Israele in «massima allerta» per un possibile attacco Usa all'Iran, secondo Channel 12. Nessuna conferma ufficiale.", "Il Regno Unito ha ritirato «temporaneamente» il personale dell'ambasciata a Teheran «per motivi di sicurezza».", "Channel 12: la decisione di Trump potrebbe arrivare «nel giro di poche ore»."]},
+ "reel_blocos": [
+  "⚠️ Israele in «massima allerta» per un possibile nuovo attacco Usa all'Iran, secondo la tv israeliana Channel 12.",
+  "Sempre secondo Channel 12, una decisione di Trump potrebbe arrivare «nel giro di poche ore». Tra i possibili obiettivi: siti nucleari come «Pickaxe Mountain», vicino a Natanz, e infrastrutture energetiche.",
+  "Intanto Londra ha ritirato «temporaneamente» il personale dell'ambasciata in Iran «per motivi di sicurezza»: la sede lavora da remoto e il Foreign Office sconsiglia ogni viaggio nel Paese.",
+  "Nessuna conferma ufficiale da Washington o Tel Aviv: la notizia si basa su fonti anonime."
+ ],
+ "fotos": [
+  {"url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Atomanlage_Natanz_%282022%29.jpg", "credito": "Foto: Parsa 2au (CC BY-SA 4.0), archivio 2022", "pos": "50% 50%"}
+ ],
+ "legenda": "Secondo Channel 12, Israele è in «massima allerta» per un possibile nuovo attacco Usa contro l'Iran: una decisione di Trump potrebbe arrivare «nel giro di poche ore». La tv parla di un'operazione «limitata», con obiettivi legati al programma nucleare e alle infrastrutture energetiche. Nessuna conferma ufficiale da Washington o Tel Aviv. Nel frattempo il Regno Unito ha ritirato «temporaneamente» il personale dell'ambasciata a Teheran «per motivi di sicurezza».\n\nFonte: ANSA, Channel 12, BBC\n\n#notizie #mondo #ultimora #iran #usa #israele\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
