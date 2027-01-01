@@ -1,0 +1,36 @@
+{
+ "id": "20270101-13",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Tregua di Capodanno: Kiev denuncia oltre 5.000 violazioni russe, Mosca ne accusa Kiev più di 4.000",
+ "fontes": [
+  "Al Jazeera",
+  "ANSA",
+  "France24"
+ ],
+ "links": [
+  "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
+  "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says"
+ ],
+ "story": {
+  "blocos": [
+   "⚠️ Tregua di Capodanno tra Russia e Ucraina: i due Paesi si accusano a vicenda di violazioni.",
+   "Secondo Kiev: 6 civili morti e 15 feriti, oltre 5.000 violazioni russe. Mosca parla di 4.007 violazioni ucraine.",
+   "Prossima pausa di due giorni dal 5 gennaio, prima del Natale ortodosso."
+  ]
+ },
+ "reel_blocos": [
+  "⚠️ La tregua di Capodanno è già sotto accusa: Kiev e Mosca si rimproverano a vicenda.",
+  "Secondo lo Stato maggiore ucraino, 6 civili morti e 15 feriti e oltre 5.000 violazioni russe, quasi 4.700 con droni. Un bambino è tra le vittime a Kharkiv, secondo un funzionario locale.",
+  "Il ministero della Difesa russo ribatte: prima 420 violazioni ucraine, poi 4.007. E parla di «una diminuzione dell'intensità del fuoco lungo tutto il fronte».",
+  "Cosa succede adesso: la terza pausa di due giorni scatta il 5 gennaio. Intanto i due Paesi hanno scambiato 700 prigionieri."
+ ],
+ "fotos": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Kharkiv_drone_strike%2C_7_July_2025_-_04.webp",
+   "credito": "Foto: State Emergency Service of Ukraine (CC BY 4.0)",
+   "pos": "50% 50%"
+  }
+ ],
+ "legenda": "Seconda delle tre pause di due giorni per le feste tra Russia e Ucraina: i civili nelle città hanno avuto un po' di tregua, ma sul fronte si combatte ancora. Secondo Kiev, 6 civili uccisi e 15 feriti; secondo Mosca, è l'Ucraina a violare l'intesa. Prossimo stop dal 5 gennaio.\n\nFonte: Al Jazeera, ANSA, France24\n\n#notizie #mondo #ucraina #russia #tregua #ultimora\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
