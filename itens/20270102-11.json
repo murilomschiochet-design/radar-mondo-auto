@@ -1,0 +1,12 @@
+{
+ "id": "20270102-11",
+ "formato": "reel_video",
+ "chip": "Mondo",
+ "titulo": "Usa, per la prima volta in Iran la «madre di tutte le bombe»: il Centcom conferma la GBU-43 su un'isola iraniana",
+ "fontes": ["ANSA", "CNN", "DVIDS"],
+ "links": ["https://www.ansa.it/sito/notizie/mondo/2027/01/02/gli-usa-sganciano-la-madre-di-tutte-le-bombe-contro-unisola-iraniana_101b576d-e643-41c4-b9c9-4851681de563.html", "https://www.dvidshub.net/video/1034786"],
+ "story": {"blocos": ["💣 Gli Usa hanno sganciato per la prima volta in Iran la GBU-43, la «madre di tutte le bombe», su un'isola iraniana.", "Lo conferma il Centcom: colpita un'isola usata dai Pasdaran «per minacciare i vicini».", "Secondo la Cnn, l'attacco Usa durerà «giorni, non ore»."]},
+ "fatos": [["💣 Gli Usa hanno sganciato la GBU-43, la «madre di tutte le bombe», su un'isola iraniana."], ["Il Centcom: «Durante le ore iniziali della ripresa delle operazioni, le forze americane hanno sganciato una GBU-43»."], ["Secondo la Cnn, l'attacco durerà giorni, non ore."]],
+ "video": {"arquivo": "videos/20270102-11.mp4", "trechos": [[2, 3.5], [8, 3.5], [14, 6]], "foco": 0.5, "credito": "Video: DVIDS / U.S. DoD (pubblico dominio)", "fonte_url": "https://www.dvidshub.net/video/1034786", "licenca": "Dominio publico (governo EUA)"},
+ "legenda": "Gli Stati Uniti hanno usato per la prima volta in Iran la GBU-43/B, la «madre di tutte le bombe», la più grande bomba convenzionale americana. Il Centcom ha confermato: «Durante le ore iniziali della ripresa delle operazioni, le forze americane hanno sganciato una GBU-43» su un'isola che, secondo Washington, i Pasdaran usavano «per minacciare i vicini». Secondo la Cnn, l'attacco Usa durerà giorni, non ore.\n\nVideo: DVIDS / U.S. DoD (pubblico dominio)\nFonte: ANSA, CNN\n\n#notizie #mondo #ultimora #iran #usa #centcom\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
