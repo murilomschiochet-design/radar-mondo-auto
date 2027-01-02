@@ -1,0 +1,17 @@
+{
+ "id": "20270102-07",
+ "formato": "reel_texto",
+ "chip": "Mondo",
+ "titulo": "Usa e Israele colpiscono di nuovo l'Iran: Trump «l'attesa è finita». Teheran risponde con missili su Israele e sul Golfo",
+ "fontes": ["Al Jazeera", "ANSA", "Euronews"],
+ "links": ["https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far", "https://www.ansa.it/sito/notizie/mondo/2027/01/02/trump-abbiamo-attaccato-liran.-nel-mirino-la-guida-suprema-mojtaba-khamenei._2b47a11f-84c8-426a-a446-0a3c81645f10.html", "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"],
+ "story": {"blocos": ["🔴 Usa e Israele hanno lanciato un nuovo attacco congiunto contro l'Iran. Trump: «L'attesa è finita».", "Secondo Al Jazeera, esplosioni in 11 città iraniane. Teheran risponde con missili su Israele e sul Golfo.", "Axios e Fox News: Israele avrebbe tentato di colpire la Guida suprema Mojtaba Khamenei. Nessun governo ha confermato."]},
+ "reel_blocos": [
+  "🔴 ULTIM'ORA: Usa e Israele attaccano di nuovo l'Iran. Trump: «L'attesa è finita».",
+  "Secondo Al Jazeera, esplosioni in 11 città, tra cui Teheran, Mashhad, Qom e Karaj. Israele chiama l'operazione «True Alliance»: nel mirino comandanti, rampe di missili e difese aeree.",
+  "Teheran risponde con missili su Israele e su paesi del Golfo. Secondo Axios e Fox News, Israele avrebbe tentato di colpire la Guida suprema Mojtaba Khamenei: nessuno dei due governi ha confermato.",
+  "Trump avverte: se l'Iran colpirà i siti energetici della regione, sarà «obliterato». Israele parla di giorni «impegnativi»."
+ ],
+ "fotos": [{"url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Atomanlage_Natanz_%282022%29.jpg", "credito": "Foto: Parsa 2au (CC BY-SA 4.0), archivio 2022", "pos": "50% 50%"}],
+ "legenda": "Nella notte Usa e Israele hanno lanciato un nuovo attacco congiunto contro l'Iran, riaprendo le operazioni militari su larga scala. Secondo Al Jazeera ci sono state esplosioni in 11 città iraniane; Teheran ha risposto con missili contro Israele e paesi del Golfo. Axios e Fox News riferiscono che Israele avrebbe tentato di colpire la Guida suprema Mojtaba Khamenei: al momento nessun governo ha confermato.\n\nFonte: Al Jazeera, ANSA, Euronews\n\n#notizie #mondo #ultimora #iran #israele #usa\n\nSeguici @radar_mondo per non perdere le notizie del mondo, ora per ora."
+}
